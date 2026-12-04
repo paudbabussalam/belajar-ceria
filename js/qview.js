@@ -50,7 +50,9 @@ export async function renderQuestion(q, opts = {}) {
   let choices = (q.pilihan || []).slice();
   if (q.tipe === 'hitung') choices.sort((a, b) => (+a.teks) - (+b.teks));
   else if (q.tipe !== 'benar_salah' && opts.shuffleChoices !== false) choices = shuffle(choices);
-  const answers = h('div', { class: 'answers' + (choices.length >= 4 ? ' cols-4' : '') });
+  // jawaban berteks panjang: di layar sempit (HP) ditumpuk satu kolom agar tidak terpotong
+  const longText = choices.some(c => (c.teks || '').length > 9);
+  const answers = h('div', { class: 'answers' + (choices.length >= 4 ? ' cols-4' : '') + (longText ? ' long' : '') });
   answers.style.setProperty('--cols', String(Math.min(4, Math.max(2, choices.length))));
   for (const c of choices) {
     const cImg = await mediaSrc(c._gambar_local, c.gambar_url);

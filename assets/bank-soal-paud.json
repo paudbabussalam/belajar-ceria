@@ -1,0 +1,7641 @@
+{
+ "app": "ceria-belajar",
+ "jenis": "bank-soal",
+ "versi": 1,
+ "judul": "Bank Soal PAUD 4–6 Tahun (Ceria Belajar)",
+ "dibuat": "2026-12-04T00:00:00Z",
+ "kategori": [
+  {
+   "id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "nama": "Budi Pekerti",
+   "ikon": "🤲",
+   "aspek": "Nilai Agama & Budi Pekerti"
+  },
+  {
+   "id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "nama": "Perasaan & Diri",
+   "ikon": "😊",
+   "aspek": "Jati Diri"
+  },
+  {
+   "id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "nama": "Huruf & Kata",
+   "ikon": "🔤",
+   "aspek": "Dasar Literasi"
+  },
+  {
+   "id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "nama": "Angka & Membilang",
+   "ikon": "🔢",
+   "aspek": "Dasar Matematika"
+  },
+  {
+   "id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "nama": "Bentuk, Ukuran & Pola",
+   "ikon": "🔷",
+   "aspek": "Dasar Matematika"
+  },
+  {
+   "id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "nama": "Warna",
+   "ikon": "🎨",
+   "aspek": "Dasar Seni"
+  },
+  {
+   "id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "nama": "Hewan",
+   "ikon": "🐾",
+   "aspek": "Dasar Sains"
+  },
+  {
+   "id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "nama": "Buah, Sayur & Makanan",
+   "ikon": "🍎",
+   "aspek": "Dasar Sains"
+  },
+  {
+   "id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "nama": "Alam & Cuaca",
+   "ikon": "🌦️",
+   "aspek": "Dasar Sains"
+  },
+  {
+   "id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "nama": "Tubuh & Panca Indra",
+   "ikon": "👀",
+   "aspek": "Jati Diri"
+  },
+  {
+   "id": "687f18c4-0a4a-4f76-8406-2f17157189d7",
+   "nama": "Kebersihan & Kesehatan",
+   "ikon": "🧼",
+   "aspek": "Jati Diri"
+  },
+  {
+   "id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "nama": "Kendaraan & Profesi",
+   "ikon": "🚗",
+   "aspek": "Dasar Teknologi & Lingkungan Sosial"
+  },
+  {
+   "id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "nama": "Bahasa Inggris",
+   "ikon": "🔠",
+   "aspek": "Dasar Literasi"
+  },
+  {
+   "id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "nama": "Logika & Berpikir",
+   "ikon": "🧩",
+   "aspek": "Dasar Rekayasa & Berpikir"
+  }
+ ],
+ "soal": [
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "benar_salah",
+   "pertanyaan": "Sebelum makan, kita berdoa dulu.",
+   "teks_tts": null,
+   "emoji": "🍽️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "benar_salah",
+   "pertanyaan": "Sebelum tidur, kita berdoa.",
+   "teks_tts": null,
+   "emoji": "🛏️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "benar_salah",
+   "pertanyaan": "Kalau berbuat salah, kita minta maaf.",
+   "teks_tts": null,
+   "emoji": "🙏",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "benar_salah",
+   "pertanyaan": "Merebut mainan teman itu perbuatan baik.",
+   "teks_tts": null,
+   "emoji": "🧸",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "salah"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "benar_salah",
+   "pertanyaan": "Kita berkata jujur walaupun takut dimarahi.",
+   "teks_tts": null,
+   "emoji": "😊",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "benar_salah",
+   "pertanyaan": "Membuang sampah ke sungai itu baik.",
+   "teks_tts": null,
+   "emoji": "🗑️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "salah"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "benar_salah",
+   "pertanyaan": "Berbagi makanan dengan teman itu baik.",
+   "teks_tts": null,
+   "emoji": "🍪",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "benar_salah",
+   "pertanyaan": "Kita boleh memukul teman kalau sedang marah.",
+   "teks_tts": null,
+   "emoji": "😠",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "salah"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kalau dibantu teman, kita bilang apa?",
+   "teks_tts": null,
+   "emoji": "🧒",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "ff72e24e-5cd3-484f-8149-81faf1af71d0",
+     "teks": "Terima kasih",
+     "emoji": "😊",
+     "gambar": null
+    },
+    {
+     "id": "1cf50118-c6fe-491e-a408-f103b2b44df8",
+     "teks": "Pergi sana",
+     "emoji": "😠",
+     "gambar": null
+    },
+    {
+     "id": "fba42d0f-978a-4fb7-95ef-748da50a5b1f",
+     "teks": "Tidak mau",
+     "emoji": "🙅",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "ff72e24e-5cd3-484f-8149-81faf1af71d0"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kalau ingin meminjam pensil teman, kita bilang apa?",
+   "teks_tts": null,
+   "emoji": "✏️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "10026a8e-7bd2-44d4-a805-4039986c4400",
+     "teks": "Tolong pinjam, ya",
+     "emoji": "🙏",
+     "gambar": null
+    },
+    {
+     "id": "9f647021-7b89-41ec-8d32-ec555be31825",
+     "teks": "Ambil saja",
+     "emoji": "✊",
+     "gambar": null
+    },
+    {
+     "id": "0d8febce-8829-4704-9389-145efce6123e",
+     "teks": "Diam saja",
+     "emoji": "😶",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "10026a8e-7bd2-44d4-a805-4039986c4400"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Bertemu guru di pagi hari, kita mengucapkan…",
+   "teks_tts": null,
+   "emoji": "👩‍🏫",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "eb703662-862a-46cc-a3c3-54c7dd49a1ab",
+     "teks": "Selamat pagi",
+     "emoji": "☀️",
+     "gambar": null
+    },
+    {
+     "id": "94b4f87f-0a2a-4fca-9879-f6f623416373",
+     "teks": "Selamat tidur",
+     "emoji": "😴",
+     "gambar": null
+    },
+    {
+     "id": "809087df-98d4-4e6c-a84a-c782462385da",
+     "teks": "Dadah",
+     "emoji": "👋",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "eb703662-862a-46cc-a3c3-54c7dd49a1ab"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Ada teman jatuh dan menangis. Apa yang kita lakukan?",
+   "teks_tts": null,
+   "emoji": "😢",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "9b3ab511-725f-4b06-a6be-ee7b6fe97406",
+     "teks": "Menolong",
+     "emoji": "🤗",
+     "gambar": null
+    },
+    {
+     "id": "58869f51-e119-4a11-976a-ca33401e6577",
+     "teks": "Menertawakan",
+     "emoji": "😆",
+     "gambar": null
+    },
+    {
+     "id": "127e62c5-a88b-46c3-b742-47364277071d",
+     "teks": "Meninggalkan",
+     "emoji": "🚶",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "9b3ab511-725f-4b06-a6be-ee7b6fe97406"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Siapa yang menciptakan matahari, bulan, dan bintang?",
+   "teks_tts": null,
+   "emoji": "🌞",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "07b09187-2171-4af3-b660-73245b62ee7f",
+     "teks": "Tuhan",
+     "emoji": "✨",
+     "gambar": null
+    },
+    {
+     "id": "30d28e55-e3f4-439b-b808-e1129d68b128",
+     "teks": "Ayah",
+     "emoji": "👨",
+     "gambar": null
+    },
+    {
+     "id": "cb683f6b-9dcf-41c8-9db4-ce4731c6cd99",
+     "teks": "Teman",
+     "emoji": "🧒",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "07b09187-2171-4af3-b660-73245b62ee7f"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana sikap yang baik saat teman berbicara?",
+   "teks_tts": null,
+   "emoji": "🗣️",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "bda2d712-8af6-4293-b6f2-aba3bc78be89",
+     "teks": "Mendengarkan",
+     "emoji": "👂",
+     "gambar": null
+    },
+    {
+     "id": "1e5e3922-5aef-4da5-b660-ef33a00b3a8b",
+     "teks": "Berteriak",
+     "emoji": "📢",
+     "gambar": null
+    },
+    {
+     "id": "6474d2f5-a97b-4cf3-b1b3-e14e69bea8db",
+     "teks": "Pergi",
+     "emoji": "🏃",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "bda2d712-8af6-4293-b6f2-aba3bc78be89"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Selesai bermain, mainan sebaiknya…",
+   "teks_tts": null,
+   "emoji": "🧸",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "3ee36f03-05a2-423c-bd89-1e803c4ec72c",
+     "teks": "Dirapikan",
+     "emoji": "📦",
+     "gambar": null
+    },
+    {
+     "id": "ca03d2ba-83d3-4aba-af50-e5d8cb6e3e64",
+     "teks": "Dibuang",
+     "emoji": "🗑️",
+     "gambar": null
+    },
+    {
+     "id": "a30a701d-157a-4849-a5a3-c4e0140aefc9",
+     "teks": "Dibiarkan berantakan",
+     "emoji": "💥",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "3ee36f03-05a2-423c-bd89-1e803c4ec72c"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "benar_salah",
+   "pertanyaan": "Kita harus menyayangi hewan dan tumbuhan.",
+   "teks_tts": null,
+   "emoji": "🌱",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "benar_salah",
+   "pertanyaan": "Antre itu perbuatan yang baik.",
+   "teks_tts": "Mengantre itu perbuatan yang baik.",
+   "emoji": "🧍",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "fff4ebf0-a401-4bb3-a206-a07482a691f8",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Teman punya agama yang berbeda. Kita harus…",
+   "teks_tts": null,
+   "emoji": "🤝",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "798504ec-f7a4-4ee6-9185-32e4cb47f558",
+     "teks": "Tetap berteman baik",
+     "emoji": "😊",
+     "gambar": null
+    },
+    {
+     "id": "3d371c96-1f80-4cd6-b83e-0fa83cdeee34",
+     "teks": "Menjauhinya",
+     "emoji": "🙅",
+     "gambar": null
+    },
+    {
+     "id": "7a3ada4c-aea5-44b9-a730-87dcec584335",
+     "teks": "Mengejeknya",
+     "emoji": "😝",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "798504ec-f7a4-4ee6-9185-32e4cb47f558"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "tebak",
+   "pertanyaan": "Wajah ini sedang merasa apa?",
+   "teks_tts": "Wajah ini sedang merasa apa? Senang, Sedih, atau Marah?",
+   "emoji": "😄",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "89ef6eb5-92ed-4b49-9e89-aed794d5312c",
+     "teks": "Senang",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "5a22b569-ce0d-488e-83a6-a72bbb3dc978",
+     "teks": "Sedih",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "caedf1f2-3e81-4ab3-bcac-e8a0975bfccf",
+     "teks": "Marah",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "89ef6eb5-92ed-4b49-9e89-aed794d5312c"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "tebak",
+   "pertanyaan": "Wajah ini sedang merasa apa?",
+   "teks_tts": "Wajah ini sedang merasa apa? Senang, Sedih, atau Kaget?",
+   "emoji": "😢",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "b1281699-90df-4226-af59-759a2c5d6228",
+     "teks": "Senang",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "1ff25b28-6a8b-4e68-ae8d-c2f04f7644c4",
+     "teks": "Sedih",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "b2360737-7690-4b5c-b95f-51174e4ebc1f",
+     "teks": "Kaget",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "1ff25b28-6a8b-4e68-ae8d-c2f04f7644c4"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "tebak",
+   "pertanyaan": "Wajah ini sedang merasa apa?",
+   "teks_tts": "Wajah ini sedang merasa apa? Marah, Mengantuk, atau Senang?",
+   "emoji": "😠",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "e536c822-2195-44f5-9f8d-eb34b53cde96",
+     "teks": "Marah",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "127c796f-b03c-4c51-9b2c-228dc82137c7",
+     "teks": "Mengantuk",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "a7b324f7-ee8e-472a-899b-add0be392ff0",
+     "teks": "Senang",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e536c822-2195-44f5-9f8d-eb34b53cde96"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "tebak",
+   "pertanyaan": "Wajah ini sedang merasa apa?",
+   "teks_tts": "Wajah ini sedang merasa apa? Takut, Senang, atau Lapar?",
+   "emoji": "😨",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "79a5441f-8dd1-4860-acba-da57cbb7f277",
+     "teks": "Takut",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "0af99d33-d019-406e-9cb3-98d3ec05d40e",
+     "teks": "Senang",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "e1b37116-ef83-4cf1-8cbe-d471f5529f05",
+     "teks": "Lapar",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "79a5441f-8dd1-4860-acba-da57cbb7f277"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "tebak",
+   "pertanyaan": "Wajah ini sedang merasa apa?",
+   "teks_tts": "Wajah ini sedang merasa apa? Mengantuk, Marah, atau Senang?",
+   "emoji": "😴",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "324623f0-0f96-414e-9fcf-d621df727e1d",
+     "teks": "Mengantuk",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "c73e4f9d-281f-47bd-a42a-45be3d584661",
+     "teks": "Marah",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "14a1a50e-2461-44a4-b94e-ee44da4021d7",
+     "teks": "Senang",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "324623f0-0f96-414e-9fcf-d621df727e1d"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "tebak",
+   "pertanyaan": "Wajah ini sedang merasa apa?",
+   "teks_tts": "Wajah ini sedang merasa apa? Kaget, Sedih, atau Mengantuk?",
+   "emoji": "😲",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "4b253032-f451-42ce-ab6d-aac208e75ddd",
+     "teks": "Kaget",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "4a4675ad-34c0-45ea-9cb0-e8d6814ad6f4",
+     "teks": "Sedih",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "65eae3a8-4019-4992-b6a0-7130729eb077",
+     "teks": "Mengantuk",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "4b253032-f451-42ce-ab6d-aac208e75ddd"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Dapat hadiah ulang tahun, rasanya…",
+   "teks_tts": null,
+   "emoji": "🎁",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "0ddca155-d4bc-4f73-9970-7ae58b07e675",
+     "teks": "Senang",
+     "emoji": "😄",
+     "gambar": null
+    },
+    {
+     "id": "3e129525-46c4-401c-b85b-216da3bf0f5a",
+     "teks": "Sedih",
+     "emoji": "😢",
+     "gambar": null
+    },
+    {
+     "id": "561109d6-a831-4d48-92b2-cc437624dcc2",
+     "teks": "Marah",
+     "emoji": "😠",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "0ddca155-d4bc-4f73-9970-7ae58b07e675"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kalau sedang marah, sebaiknya kita…",
+   "teks_tts": null,
+   "emoji": "😠",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "f85b41b8-0c12-4abd-86ba-c43252907abd",
+     "teks": "Tarik napas pelan-pelan",
+     "emoji": "🌬️",
+     "gambar": null
+    },
+    {
+     "id": "00e6db3c-d513-4073-aa84-550a05ad4d6d",
+     "teks": "Melempar barang",
+     "emoji": "💥",
+     "gambar": null
+    },
+    {
+     "id": "21c7699f-f9a2-4032-b76c-b1da72bc83d8",
+     "teks": "Memukul teman",
+     "emoji": "👊",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "f85b41b8-0c12-4abd-86ba-c43252907abd"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kalau tersesat di pasar, kita minta tolong kepada…",
+   "teks_tts": null,
+   "emoji": "🏪",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "9890b9cf-3eee-4f34-8088-d39bccced7bb",
+     "teks": "Satpam atau petugas",
+     "emoji": "👮",
+     "gambar": null
+    },
+    {
+     "id": "200cc84e-93a9-452a-b20c-6741c1d5f166",
+     "teks": "Orang asing yang mengajak pergi",
+     "emoji": "🚗",
+     "gambar": null
+    },
+    {
+     "id": "223d9171-5905-4582-a6c5-e78b0e7c5189",
+     "teks": "Tidak ada",
+     "emoji": "🙅",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "9890b9cf-3eee-4f34-8088-d39bccced7bb"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "benar_salah",
+   "pertanyaan": "Kita boleh ikut orang asing yang memberi permen.",
+   "teks_tts": null,
+   "emoji": "🍬",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "salah"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "benar_salah",
+   "pertanyaan": "Bagian tubuh yang tertutup baju dalam tidak boleh disentuh orang lain.",
+   "teks_tts": null,
+   "emoji": "🩲",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "benar_salah",
+   "pertanyaan": "Kalau ada yang membuat kita tidak nyaman, kita cerita ke ayah, ibu, atau guru.",
+   "teks_tts": null,
+   "emoji": "🗣️",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Anak ini laki-laki atau perempuan?",
+   "teks_tts": null,
+   "emoji": "👦",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "dd412f26-cc5e-40e6-8798-832bddc56a09",
+     "teks": "Laki-laki",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "c0c449a0-452d-4295-bd5f-c7e953cae42a",
+     "teks": "Perempuan",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "dd412f26-cc5e-40e6-8798-832bddc56a09"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang bisa kita lakukan sendiri?",
+   "teks_tts": null,
+   "emoji": "🧒",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "e294adba-bace-4fd6-a5e3-f9df8a3c6b84",
+     "teks": "Memakai baju",
+     "emoji": "👕",
+     "gambar": null
+    },
+    {
+     "id": "3c38dad7-c02c-4bfd-b133-1b6ced68bc88",
+     "teks": "Menyetir mobil",
+     "emoji": "🚗",
+     "gambar": null
+    },
+    {
+     "id": "1d07f673-f782-4976-8328-7deb2743c622",
+     "teks": "Memasak di kompor",
+     "emoji": "🔥",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e294adba-bace-4fd6-a5e3-f9df8a3c6b84"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "benar_salah",
+   "pertanyaan": "Bermain korek api itu berbahaya.",
+   "teks_tts": null,
+   "emoji": "🔥",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "benar_salah",
+   "pertanyaan": "Kita boleh memasukkan jari ke stopkontak listrik.",
+   "teks_tts": null,
+   "emoji": "🔌",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "salah"
+  },
+  {
+   "kategori_id": "caa88bed-62e0-4187-9456-036c4119b516",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Saat menyeberang jalan, kita…",
+   "teks_tts": null,
+   "emoji": "🚦",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "7231ba25-4a32-4161-a9a3-72da4463a27e",
+     "teks": "Bergandengan dengan orang dewasa",
+     "emoji": "🤝",
+     "gambar": null
+    },
+    {
+     "id": "6cbf146e-edfb-43d0-9829-14f15da59b4b",
+     "teks": "Berlari sendiri",
+     "emoji": "🏃",
+     "gambar": null
+    },
+    {
+     "id": "876f2543-edf3-42e0-8bdc-9b762ef9c748",
+     "teks": "Sambil bermain bola",
+     "emoji": "⚽",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "7231ba25-4a32-4161-a9a3-72da4463a27e"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana huruf A?",
+   "teks_tts": null,
+   "emoji": "🔤",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "90cda07a-e206-4812-9edb-de2ae2310584",
+     "teks": "A",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "a7807b26-e17b-4a82-a58e-3794c0c1af6d",
+     "teks": "B",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "2d7ef7fb-5a31-4f78-8848-6318c0a9bc02",
+     "teks": "P",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "90cda07a-e206-4812-9edb-de2ae2310584"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana huruf B?",
+   "teks_tts": null,
+   "emoji": "🔤",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "4f706915-218d-4d5e-a6ba-3ab087a4941d",
+     "teks": "O",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "e687afba-3fc4-40ac-9f12-42f794b993ec",
+     "teks": "B",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "2e62c4ee-a649-4efb-b85c-6e069d413cbb",
+     "teks": "N",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e687afba-3fc4-40ac-9f12-42f794b993ec"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana huruf I?",
+   "teks_tts": null,
+   "emoji": "🔤",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "3472026b-952f-4062-977a-891d7f964d5a",
+     "teks": "R",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "8199a1d7-461c-4c5d-97d9-5a9a4e58ebde",
+     "teks": "D",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "e2ae00fa-2156-4bee-b116-4646212114d3",
+     "teks": "I",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e2ae00fa-2156-4bee-b116-4646212114d3"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana huruf U?",
+   "teks_tts": null,
+   "emoji": "🔤",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "e4ec302d-c925-4a1e-8d6b-bb682354b061",
+     "teks": "U",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "9c722130-a95c-435c-965d-631bde57ea83",
+     "teks": "S",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "c9f52e48-38b5-434c-b421-7845bba12f21",
+     "teks": "K",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e4ec302d-c925-4a1e-8d6b-bb682354b061"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana huruf M?",
+   "teks_tts": null,
+   "emoji": "🔤",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "6028aa97-e3ac-4c42-bfd7-d5de2dbf93de",
+     "teks": "T",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "ae7c444e-e9f5-444f-a8ce-53c4bcc4a2c3",
+     "teks": "M",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "cb861c41-7ad0-4ebe-af15-ead175f5eea7",
+     "teks": "A",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "ae7c444e-e9f5-444f-a8ce-53c4bcc4a2c3"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana huruf S?",
+   "teks_tts": null,
+   "emoji": "🔤",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "680a7822-9c1d-4729-bf5b-2ecb050a05fc",
+     "teks": "R",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "3f42e2b7-17c1-4b53-91cd-1a68d8f7b6d0",
+     "teks": "E",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "0dd8c095-9092-446a-935a-cc00a4fe8d5b",
+     "teks": "S",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "0dd8c095-9092-446a-935a-cc00a4fe8d5b"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "tebak",
+   "pertanyaan": "Huruf apa ini?",
+   "teks_tts": "Huruf apa ini?",
+   "emoji": "K",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "536251db-eebf-4496-b45c-72132355038c",
+     "teks": "C",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "312ccc6c-18b5-4724-93cb-a92e536f1777",
+     "teks": "K",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "156f3817-d5ef-48ab-9271-556fb82b939f",
+     "teks": "A",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "312ccc6c-18b5-4724-93cb-a92e536f1777"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "tebak",
+   "pertanyaan": "Huruf apa ini?",
+   "teks_tts": "Huruf apa ini?",
+   "emoji": "O",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "a07e9a17-a034-482f-9d21-42f41a45b67e",
+     "teks": "C",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "e537c5a2-b725-4c65-9068-e639f9af7401",
+     "teks": "O",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "e2c6495d-3228-43f2-9012-720d451424cc",
+     "teks": "A",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e537c5a2-b725-4c65-9068-e639f9af7401"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "tebak",
+   "pertanyaan": "Huruf apa ini?",
+   "teks_tts": "Huruf apa ini?",
+   "emoji": "R",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "1c34eb9a-d626-466d-84cd-a68fcd1d01b6",
+     "teks": "M",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "3933fdfc-a628-45c4-9cac-6f970c1e8e60",
+     "teks": "R",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "ee9d5ae1-7fa1-4e65-a8c5-59691eeac3ff",
+     "teks": "S",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "3933fdfc-a628-45c4-9cac-6f970c1e8e60"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "tebak",
+   "pertanyaan": "Huruf apa ini?",
+   "teks_tts": "Huruf apa ini?",
+   "emoji": "T",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "5f7e81b3-01da-48a3-8f9b-8397c2371ba3",
+     "teks": "P",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "4e50e773-d3ac-4656-ab71-fe8b6920071b",
+     "teks": "T",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "a6a73541-f26c-4c0b-b770-1449c7533ba5",
+     "teks": "L",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "4e50e773-d3ac-4656-ab71-fe8b6920071b"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "tebak",
+   "pertanyaan": "Huruf apa ini?",
+   "teks_tts": "Huruf apa ini?",
+   "emoji": "N",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "a8282c0e-fa70-40be-a229-d01e1d92288e",
+     "teks": "K",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "9a778b63-867d-49e4-80b7-a5c9bb4ed7d0",
+     "teks": "W",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "ddb1100a-0413-4af6-b535-835dff0d6dc9",
+     "teks": "N",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "ddb1100a-0413-4af6-b535-835dff0d6dc9"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "tebak",
+   "pertanyaan": "Huruf apa ini?",
+   "teks_tts": "Huruf apa ini?",
+   "emoji": "P",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "8f9e5641-d4eb-425c-96ea-5b52d3f9b7e9",
+     "teks": "P",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "5ab2a96f-1294-4754-a90b-eaee7db681b0",
+     "teks": "A",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "01a7a2aa-141a-4e53-b429-b82cba51f0fa",
+     "teks": "R",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "8f9e5641-d4eb-425c-96ea-5b52d3f9b7e9"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Bola diawali huruf apa?",
+   "teks_tts": null,
+   "emoji": "⚽",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "bd2a8bbc-c5b2-4c8f-9125-22e19724d818",
+     "teks": "B",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "1c52a02e-cf01-43b0-af55-c14431515888",
+     "teks": "D",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "b0266a4b-9521-4576-9e8b-a90c2bfe840c",
+     "teks": "P",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "bd2a8bbc-c5b2-4c8f-9125-22e19724d818"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Ikan diawali huruf apa?",
+   "teks_tts": null,
+   "emoji": "🐟",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "bd7305da-066e-4c8f-97a9-269316bec1ef",
+     "teks": "A",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "5bf4cd8b-555d-403d-93b8-41cbf2e09dba",
+     "teks": "I",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "aa7fb7af-1feb-4e4a-8512-f0236c9cd4f7",
+     "teks": "U",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "5bf4cd8b-555d-403d-93b8-41cbf2e09dba"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kucing diawali huruf apa?",
+   "teks_tts": null,
+   "emoji": "🐱",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "29a522d5-cdbb-4712-80a8-5d138db197e0",
+     "teks": "G",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "7bc3e97b-85c9-4381-863f-530de62be6a4",
+     "teks": "K",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "77cb08ff-8f2a-49b8-89d5-5f5a91d3d9cc",
+     "teks": "S",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "7bc3e97b-85c9-4381-863f-530de62be6a4"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mobil diawali huruf apa?",
+   "teks_tts": null,
+   "emoji": "🚗",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "1943158a-7043-471a-938b-b42ff0977507",
+     "teks": "M",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "17d5c31f-f78f-4a47-bfea-db16e2846ab1",
+     "teks": "N",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "7812d506-0f6f-45a4-a9dc-92bc19768bff",
+     "teks": "W",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "1943158a-7043-471a-938b-b42ff0977507"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Sapi diawali huruf apa?",
+   "teks_tts": null,
+   "emoji": "🐮",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "c0baef61-2346-4bb5-946e-78f344f15ad0",
+     "teks": "C",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "8c5388ce-e93a-4c14-832f-969e546b029d",
+     "teks": "S",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "9848b5f3-2b40-4f78-bc5b-20cf416a5cfb",
+     "teks": "Z",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "8c5388ce-e93a-4c14-832f-969e546b029d"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Topi diawali huruf apa?",
+   "teks_tts": null,
+   "emoji": "🎩",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "6df6f69f-f7aa-437d-a95a-54b96ca41665",
+     "teks": "D",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "6539f04a-6412-4aea-9d65-eb1ddddd52af",
+     "teks": "P",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "5d99b1f2-58c9-46f5-89f0-956c1c1276dd",
+     "teks": "T",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "5d99b1f2-58c9-46f5-89f0-956c1c1276dd"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Rumah diawali huruf apa?",
+   "teks_tts": null,
+   "emoji": "🏠",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "8ef90dbb-a986-452a-a465-f4fcf6b96c10",
+     "teks": "L",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "61203d53-b6c9-417e-87a9-ff0cfc242d17",
+     "teks": "R",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "993b3399-432e-4efb-837d-dffd5c160690",
+     "teks": "H",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "61203d53-b6c9-417e-87a9-ff0cfc242d17"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Ular diawali huruf apa?",
+   "teks_tts": null,
+   "emoji": "🐍",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "ade832e4-3ba3-4647-aca0-37f5c2860f41",
+     "teks": "O",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "c490ec99-5ae4-4284-aecb-bfa2fbf45502",
+     "teks": "U",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "c3613092-b3e3-43e1-bbac-24fa36c0a611",
+     "teks": "A",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "c490ec99-5ae4-4284-aecb-bfa2fbf45502"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana tulisan yang sesuai gambar?",
+   "teks_tts": null,
+   "emoji": "📕",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "8ebdccae-a3e7-48c7-8aa4-b63ab723db62",
+     "teks": "BUKU",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "cfc6bf6e-40e8-4c14-b74f-be920b56c18c",
+     "teks": "BOLA",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "10880fdc-31bc-4050-99a6-924741953dc1",
+     "teks": "BAJU",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "8ebdccae-a3e7-48c7-8aa4-b63ab723db62"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana tulisan yang sesuai gambar?",
+   "teks_tts": null,
+   "emoji": "🐟",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "8ee7c9ff-231e-4350-8984-ce86b54a3a34",
+     "teks": "IKAN",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "4e7ed266-513b-4beb-90d6-e534a39fdff3",
+     "teks": "ITIK",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "0a56e828-87e6-4bdf-9933-4dd68e3b609d",
+     "teks": "INI",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "8ee7c9ff-231e-4350-8984-ce86b54a3a34"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana tulisan yang sesuai gambar?",
+   "teks_tts": null,
+   "emoji": "🥛",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "00d6a167-b11e-483f-95cd-e9cef91f7cb6",
+     "teks": "SAPU",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "fb9dd5c7-0cef-4500-8a5c-3f4f93e3e8ee",
+     "teks": "SUSU",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "c05188e4-3260-467c-b092-5bad7184d66e",
+     "teks": "SOTO",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "fb9dd5c7-0cef-4500-8a5c-3f4f93e3e8ee"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana tulisan yang sesuai gambar?",
+   "teks_tts": null,
+   "emoji": "👁️",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "53947a54-40d3-48f2-ae7e-d92cd1b7ce4d",
+     "teks": "MATA",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "6ba93109-b02c-4dfc-8bec-795cbb2e9372",
+     "teks": "MAMA",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "00df894c-f63d-4c00-a731-e50c71c556a5",
+     "teks": "MEJA",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "53947a54-40d3-48f2-ae7e-d92cd1b7ce4d"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kata mana yang berakhiran bunyi \"-ku\" seperti BUKU?",
+   "teks_tts": "Kata mana yang bunyi akhirnya sama dengan buku?",
+   "emoji": "📕",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "38579e9b-0200-454c-8924-eb2f97720c02",
+     "teks": "SAKU",
+     "emoji": "👖",
+     "gambar": null
+    },
+    {
+     "id": "4f2deb12-8394-416d-a05e-6509af99ed11",
+     "teks": "MEJA",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "a79a8139-a8dc-4857-bc19-62a4f0029a06",
+     "teks": "BOLA",
+     "emoji": "⚽",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "38579e9b-0200-454c-8924-eb2f97720c02"
+  },
+  {
+   "kategori_id": "14c23dc8-fb9c-488f-b991-2152b68e0e6f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kata \"MA-TA\" terdiri dari berapa suku kata?",
+   "teks_tts": "Kata mata terdiri dari berapa suku kata? Ma, ta.",
+   "emoji": "👁️",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "b382ebe5-da92-48ee-a61b-b20c3e4723de",
+     "teks": "1",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "18b9fa44-0643-452c-9221-e987bb129c66",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "62328c1c-a725-454c-9f62-3e86324b91ae",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "18b9fa44-0643-452c-9221-e987bb129c66"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa banyak?",
+   "teks_tts": null,
+   "emoji": "🍎",
+   "jumlah": 2,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "0e199565-10c8-4cc6-8835-ef1c35dd22c5",
+     "teks": "1",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "f64a714b-faac-4902-9b49-04fcd77d7824",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "9731b457-17a6-449b-bebb-a616ef1afd8d",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "f64a714b-faac-4902-9b49-04fcd77d7824"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa banyak?",
+   "teks_tts": null,
+   "emoji": "🐥",
+   "jumlah": 3,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "13d02cd5-5072-4144-9a69-a5baee639085",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "12ee29a5-c044-4b93-9733-b418a21bf02d",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "1b53165a-ba6e-45dd-bc47-bc87835ad2f6",
+     "teks": "4",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "12ee29a5-c044-4b93-9733-b418a21bf02d"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa banyak?",
+   "teks_tts": null,
+   "emoji": "⭐",
+   "jumlah": 4,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "81689cd0-9dd7-4b98-b91c-d3ba4990100b",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "be303116-713b-43c4-a2a0-7acb2ac18965",
+     "teks": "4",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "05fc02c0-a07d-4e10-8598-1d8b01a48311",
+     "teks": "5",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "be303116-713b-43c4-a2a0-7acb2ac18965"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa banyak?",
+   "teks_tts": null,
+   "emoji": "🎈",
+   "jumlah": 5,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "30bb848f-949d-4cb1-b418-762cf76ad0cd",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "20b8e485-3d60-43d0-839c-2e8d213397ff",
+     "teks": "4",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "2f969c3b-6f82-4c0f-aba1-701715063d22",
+     "teks": "5",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "2f969c3b-6f82-4c0f-aba1-701715063d22"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa banyak?",
+   "teks_tts": null,
+   "emoji": "🐟",
+   "jumlah": 6,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "2f9e7591-a6d8-4eb8-bdea-aed40b47bffe",
+     "teks": "5",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "4833d768-cc66-4b67-afd7-a7e169e887e8",
+     "teks": "6",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "e9381cd8-8785-4182-ad3f-18d1258496ea",
+     "teks": "7",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "4833d768-cc66-4b67-afd7-a7e169e887e8"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa banyak?",
+   "teks_tts": null,
+   "emoji": "🌸",
+   "jumlah": 7,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "f1af1a40-1b78-4c25-b8fa-9fd92f091ab4",
+     "teks": "5",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "38cf4385-5535-4709-830b-b4332f4e2c82",
+     "teks": "6",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "ddab481a-a0f2-42ad-8651-5c3664d23fe8",
+     "teks": "7",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "ddab481a-a0f2-42ad-8651-5c3664d23fe8"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa banyak?",
+   "teks_tts": null,
+   "emoji": "🚗",
+   "jumlah": 8,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "6dbe7bca-b91a-4dc4-9664-0dff6551880a",
+     "teks": "6",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "989e444f-8f41-445a-943b-3fde53a91798",
+     "teks": "8",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "3f469147-c3bf-44ad-b453-30b34fe2c369",
+     "teks": "9",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "989e444f-8f41-445a-943b-3fde53a91798"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa banyak?",
+   "teks_tts": null,
+   "emoji": "🍌",
+   "jumlah": 9,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "2bb31722-4bb8-442b-9825-c652318dc4b9",
+     "teks": "7",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "2552a348-4717-46b5-82ca-e1753d4dd7da",
+     "teks": "9",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "6ea0296d-58ea-435e-a861-0982f27bf033",
+     "teks": "10",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "2552a348-4717-46b5-82ca-e1753d4dd7da"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa banyak?",
+   "teks_tts": null,
+   "emoji": "⚽",
+   "jumlah": 10,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "9dc0f423-00a1-404a-aff4-c7139cd04e30",
+     "teks": "8",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "27db1966-a32c-4c0a-b761-9f04057f26ac",
+     "teks": "10",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "19876016-fcda-40ad-85e2-8a87aeb667d5",
+     "teks": "12",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "27db1966-a32c-4c0a-b761-9f04057f26ac"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa kupu-kupu?",
+   "teks_tts": null,
+   "emoji": "🦋",
+   "jumlah": 3,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "809ddcd3-06ac-4a30-a87b-a32147399650",
+     "teks": "1",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "a306505d-68bb-46e1-a3d6-debd34e5cd22",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "51019fa1-9b6e-4304-b729-e0e2e386b24a",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "51019fa1-9b6e-4304-b729-e0e2e386b24a"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa lebah?",
+   "teks_tts": null,
+   "emoji": "🐝",
+   "jumlah": 4,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "b7c1d7ea-cd74-41dc-8de4-f5bc94dff97c",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "90fc52be-d12b-4c9c-af6f-6d271c7f479a",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "60e5ec39-a75e-4429-af4d-6e6e18d69892",
+     "teks": "4",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "60e5ec39-a75e-4429-af4d-6e6e18d69892"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa kue?",
+   "teks_tts": null,
+   "emoji": "🍪",
+   "jumlah": 5,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "89f880b5-ecb8-4982-905c-8d1338c8b6f6",
+     "teks": "4",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "9e708df1-5619-4eb9-944b-b1ec15f38289",
+     "teks": "5",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "0ec624e0-093a-456e-b78f-04bbcf7d2e10",
+     "teks": "7",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "9e708df1-5619-4eb9-944b-b1ec15f38289"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa kepik?",
+   "teks_tts": null,
+   "emoji": "🐞",
+   "jumlah": 6,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "f17af36a-400b-4aa2-8098-72c1f53897d1",
+     "teks": "5",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "6e43e3e5-e4e0-41a9-ad04-fc04b379b3b5",
+     "teks": "6",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "8b50d9d5-9a45-4f54-880e-c3e5e1f48e8f",
+     "teks": "7",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "6e43e3e5-e4e0-41a9-ad04-fc04b379b3b5"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa stroberi?",
+   "teks_tts": null,
+   "emoji": "🍓",
+   "jumlah": 7,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "df105b8e-bb24-4d90-9049-7c3a788155e7",
+     "teks": "6",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "6f4aa37f-d17d-46a6-8236-af4c95d140ca",
+     "teks": "7",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "372d818d-344e-45c7-96e5-fa8c15878886",
+     "teks": "9",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "6f4aa37f-d17d-46a6-8236-af4c95d140ca"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa ikan?",
+   "teks_tts": null,
+   "emoji": "🐠",
+   "jumlah": 8,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "6c47e779-f9b3-4550-ad1e-71267edb21fd",
+     "teks": "6",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "1bce3ae3-e236-4d49-a8d3-fda40fbad945",
+     "teks": "7",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "3ce0e096-6b45-4012-8ead-6a06fe599fec",
+     "teks": "8",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "3ce0e096-6b45-4012-8ead-6a06fe599fec"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa bunga matahari?",
+   "teks_tts": null,
+   "emoji": "🌻",
+   "jumlah": 9,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "80861ca2-5f0f-497e-95ca-88305a39aedc",
+     "teks": "7",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "130c3744-0b72-4a6c-ba1e-61e23e93ad8b",
+     "teks": "8",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "867d5402-1490-4070-a1b1-99c2efa5bea5",
+     "teks": "9",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "867d5402-1490-4070-a1b1-99c2efa5bea5"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa jeruk?",
+   "teks_tts": null,
+   "emoji": "🍊",
+   "jumlah": 10,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "fb9ed4cd-f434-48ab-bca8-0f4fb60eec4f",
+     "teks": "8",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "9e319bac-bc7f-4787-a2dd-167d96f767ad",
+     "teks": "10",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "b62d344e-45f3-40e3-abfb-f6983fe5deb8",
+     "teks": "12",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "9e319bac-bc7f-4787-a2dd-167d96f767ad"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa anak ayam?",
+   "teks_tts": null,
+   "emoji": "🐣",
+   "jumlah": 2,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "29dd0480-dea8-4bb1-81f4-ed23a230f45d",
+     "teks": "1",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "3ff7db9d-1402-4816-9347-f91905c26e99",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "5c86a110-859f-486f-a582-ead722b2a502",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "3ff7db9d-1402-4816-9347-f91905c26e99"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "hitung",
+   "pertanyaan": "Ada berapa kue mangkuk?",
+   "teks_tts": null,
+   "emoji": "🧁",
+   "jumlah": 1,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "049d87ba-3b44-4a84-a9cb-d5f209b131b8",
+     "teks": "1",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "c4db73f6-9c8b-4a74-b7e5-7c225cfee6b7",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "bb210b1a-308d-4f49-891f-d1878f08fb64",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "049d87ba-3b44-4a84-a9cb-d5f209b131b8"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana angka 3?",
+   "teks_tts": null,
+   "emoji": "🔢",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "42fca2af-352d-49ce-a863-482764600305",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "4d2e0389-9902-416a-96eb-9643122386c4",
+     "teks": "8",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "695b71de-311e-46dc-8c7a-3c04bf4148d3",
+     "teks": "5",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "42fca2af-352d-49ce-a863-482764600305"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana angka 7?",
+   "teks_tts": null,
+   "emoji": "🔢",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "95d95a49-8473-4e56-891a-d8fdd199917b",
+     "teks": "1",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "1ffa6672-49f3-409e-8a3b-aae86f653309",
+     "teks": "7",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "3e007dd4-29a8-4302-b150-7f76fe118de9",
+     "teks": "4",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "1ffa6672-49f3-409e-8a3b-aae86f653309"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "tebak",
+   "pertanyaan": "Angka berapa ini?",
+   "teks_tts": "Angka berapa ini?",
+   "emoji": "6",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "8a321fa1-9857-4948-8876-3c57f252e3e2",
+     "teks": "9",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "284459bd-d3a3-47d6-ad9b-9a139717ae52",
+     "teks": "6",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "79328bf0-3509-4b06-86ca-2afa9314181f",
+     "teks": "5",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "284459bd-d3a3-47d6-ad9b-9a139717ae52"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "tebak",
+   "pertanyaan": "Angka berapa ini?",
+   "teks_tts": "Angka berapa ini?",
+   "emoji": "9",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "a8bc1e68-415f-402e-8c24-c6cd8ba045ec",
+     "teks": "6",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "676f7e28-31a8-4490-b17d-1685a13c64ef",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "448fce67-010c-47ec-8771-5241554a10eb",
+     "teks": "9",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "448fce67-010c-47ec-8771-5241554a10eb"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang LEBIH BANYAK?",
+   "teks_tts": "Mana yang lebih banyak?",
+   "emoji": "⚖️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "3323175e-878a-49e4-879a-ce39b7267322",
+     "teks": "🍎 🍎",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "9ff068f0-c4d7-4522-94be-df88d16eb8a0",
+     "teks": "🍎 🍎 🍎 🍎",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "78baf1e6-3b41-40d7-96e0-e98024e856fd",
+     "teks": "🍎",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "9ff068f0-c4d7-4522-94be-df88d16eb8a0"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang LEBIH SEDIKIT?",
+   "teks_tts": "Mana yang lebih sedikit?",
+   "emoji": "⚖️",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "f36db2ad-a4a9-4856-93dd-a8b7aa7c8dc6",
+     "teks": "⭐ ⭐ ⭐",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "8af7256a-c823-469d-8dfa-84c3bb33a371",
+     "teks": "⭐ ⭐ ⭐ ⭐ ⭐",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "94fb95dc-526a-42c9-98e1-9d0f5392f70c",
+     "teks": "⭐",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "94fb95dc-526a-42c9-98e1-9d0f5392f70c"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Setelah angka 4 adalah angka…",
+   "teks_tts": "Satu, dua, tiga, empat, lalu angka berapa?",
+   "emoji": "🔢",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "089ad6e0-6921-4188-adb1-e5eed063c4d5",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "1947d54a-c69e-4274-8ceb-7c5727539f67",
+     "teks": "5",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "8093c0b2-28d1-4f3a-bcef-f97f5a4e61cf",
+     "teks": "6",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "1947d54a-c69e-4274-8ceb-7c5727539f67"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Sebelum angka 8 adalah angka…",
+   "teks_tts": null,
+   "emoji": "🔢",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "a1591a38-7d1b-43fb-9694-093c39025bff",
+     "teks": "7",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "5a7878ef-18a1-4377-9e5b-60f7361a900c",
+     "teks": "9",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "674a7963-0669-4108-a650-f30f84f162b6",
+     "teks": "6",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "a1591a38-7d1b-43fb-9694-093c39025bff"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "1, 2, 3, … angka berapa selanjutnya?",
+   "teks_tts": "Satu, dua, tiga, lalu angka berapa?",
+   "emoji": "🔢",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "3e0dce5b-5462-4c4b-b23b-e1fb00cfecc1",
+     "teks": "5",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "e69e238f-1959-4776-bc1c-85f277b37061",
+     "teks": "4",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "1b4d9e7c-c401-4060-83a9-73dbd96f174b",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e69e238f-1959-4776-bc1c-85f277b37061"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "2 apel ditambah 1 apel jadi berapa?",
+   "teks_tts": "Dua apel ditambah satu apel, jadi berapa apel?",
+   "emoji": "🍎",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "b62e9dca-4fb4-4825-bf65-02ba15483602",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "69b8b5ab-5b18-4e6f-a8f8-34fcb881d5c6",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "12c639d2-2e77-475a-9fe4-8ebde9071e1a",
+     "teks": "4",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "69b8b5ab-5b18-4e6f-a8f8-34fcb881d5c6"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Ada 3 burung, 1 terbang pergi. Sisa berapa?",
+   "teks_tts": "Ada tiga burung. Satu burung terbang pergi. Sisa berapa burung?",
+   "emoji": "🐦",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "3df2b2a3-6a60-470e-bd8b-5be54ef5a085",
+     "teks": "1",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "1a5ae078-e76d-4141-bf46-49ae94ea8929",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "9dd19324-e6d7-44df-a781-96feb73f7f3d",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "1a5ae078-e76d-4141-bf46-49ae94ea8929"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kita punya berapa tangan?",
+   "teks_tts": null,
+   "emoji": "✋",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "18d8b204-decc-49a0-89dc-39efa311acaa",
+     "teks": "1",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "7515199c-4288-4852-a1ec-1230e4bacb75",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "c0f5e390-c5df-4d24-87bd-e1f3ad25641d",
+     "teks": "5",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "7515199c-4288-4852-a1ec-1230e4bacb75"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Satu tangan punya berapa jari?",
+   "teks_tts": null,
+   "emoji": "🖐️",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "d9d4c6c2-0ffb-4d05-95be-df92ef0d579e",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "3811f5c5-3735-4cf6-81c8-af210d3e30ae",
+     "teks": "4",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "f635aaa8-526f-4491-b9e2-b246540a55ae",
+     "teks": "5",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "f635aaa8-526f-4491-b9e2-b246540a55ae"
+  },
+  {
+   "kategori_id": "0a89a060-4c29-423c-9b46-2d377236250f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kucing punya berapa kaki?",
+   "teks_tts": null,
+   "emoji": "🐱",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "a0012c40-a418-4431-a3c5-16209f78dbbd",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "67fe8fbe-ea03-4b5d-99c1-c45eec5c1cce",
+     "teks": "4",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "592cb149-24fe-4141-875f-6a1edcdbe8cd",
+     "teks": "6",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "67fe8fbe-ea03-4b5d-99c1-c45eec5c1cce"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang berbentuk LINGKARAN?",
+   "teks_tts": "Mana yang berbentuk lingkaran?",
+   "emoji": "🔍",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "beea4ac2-ad17-4e79-bbef-987d161d8219",
+     "teks": "Lingkaran",
+     "emoji": "🔵",
+     "gambar": null
+    },
+    {
+     "id": "6d4912fe-190a-4ad8-92e2-c014a4df59b2",
+     "teks": "Segitiga",
+     "emoji": "🔺",
+     "gambar": null
+    },
+    {
+     "id": "4f50092a-2f69-4213-aa34-e283ab32d0cf",
+     "teks": "Persegi",
+     "emoji": "🟦",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "beea4ac2-ad17-4e79-bbef-987d161d8219"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang berbentuk SEGITIGA?",
+   "teks_tts": "Mana yang berbentuk segitiga?",
+   "emoji": "🔍",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "e454cd11-8228-4380-a9ab-14d6b1cfe967",
+     "teks": "Persegi",
+     "emoji": "🟥",
+     "gambar": null
+    },
+    {
+     "id": "6fa544f0-6e22-41b2-a264-84675a7d9ef4",
+     "teks": "Segitiga",
+     "emoji": "🔺",
+     "gambar": null
+    },
+    {
+     "id": "63a5c8f9-cced-4ea7-9ef9-1f752782f7da",
+     "teks": "Lingkaran",
+     "emoji": "🟢",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "6fa544f0-6e22-41b2-a264-84675a7d9ef4"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang berbentuk PERSEGI?",
+   "teks_tts": "Mana yang berbentuk persegi?",
+   "emoji": "🔍",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "ca2996ec-b3e3-48b5-8778-444a4940b412",
+     "teks": "Lingkaran",
+     "emoji": "🟡",
+     "gambar": null
+    },
+    {
+     "id": "9cfe0a05-bf56-4d1c-9df2-31f56e3bbb27",
+     "teks": "Bintang",
+     "emoji": "⭐",
+     "gambar": null
+    },
+    {
+     "id": "f9d70c23-0083-4bbf-929d-ce8f69099c3f",
+     "teks": "Persegi",
+     "emoji": "🟩",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "f9d70c23-0083-4bbf-929d-ce8f69099c3f"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "tebak",
+   "pertanyaan": "Bentuk apa ini?",
+   "teks_tts": "Bentuk apa ini? Hati, Bintang, atau Bulan?",
+   "emoji": "❤️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "5bab21c5-db40-4660-b54c-408e9642d267",
+     "teks": "Hati",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "c1708b5e-fd34-4fb0-a009-4b9630a2aecd",
+     "teks": "Bintang",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "b43f19a4-30c3-4648-8895-73df4ef7bd22",
+     "teks": "Bulan",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "5bab21c5-db40-4660-b54c-408e9642d267"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "tebak",
+   "pertanyaan": "Bentuk apa ini?",
+   "teks_tts": "Bentuk apa ini? Lingkaran, Bintang, atau Hati?",
+   "emoji": "⭐",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "b60e8b76-6f66-4eed-aaae-5f50259c626b",
+     "teks": "Lingkaran",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "af3a0312-a6e8-4719-9097-2b7ebb71e318",
+     "teks": "Bintang",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "3f4a583f-236a-46fc-8d04-160d6f047092",
+     "teks": "Hati",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "af3a0312-a6e8-4719-9097-2b7ebb71e318"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Benda mana yang bentuknya bulat seperti lingkaran?",
+   "teks_tts": null,
+   "emoji": "⚪",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "8448f2cf-4423-4c5e-9ec6-842b67f60d41",
+     "teks": "Bola",
+     "emoji": "⚽",
+     "gambar": null
+    },
+    {
+     "id": "5123705d-c404-40c1-a333-9163bb060012",
+     "teks": "Buku",
+     "emoji": "📕",
+     "gambar": null
+    },
+    {
+     "id": "401eaf1c-a296-4a3a-a8c3-a2bbd580c81a",
+     "teks": "Pensil",
+     "emoji": "✏️",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "8448f2cf-4423-4c5e-9ec6-842b67f60d41"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana hewan yang paling BESAR?",
+   "teks_tts": "Mana hewan yang paling besar?",
+   "emoji": "📏",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "6c211ff1-d949-4deb-bdbf-9afddce3b3a8",
+     "teks": "Semut",
+     "emoji": "🐜",
+     "gambar": null
+    },
+    {
+     "id": "e6c21d85-cd76-4cde-b796-c8565024c696",
+     "teks": "Gajah",
+     "emoji": "🐘",
+     "gambar": null
+    },
+    {
+     "id": "e487e7db-064a-40b7-90fe-461d32249ed1",
+     "teks": "Kucing",
+     "emoji": "🐱",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e6c21d85-cd76-4cde-b796-c8565024c696"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana hewan yang paling KECIL?",
+   "teks_tts": "Mana hewan yang paling kecil?",
+   "emoji": "📏",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "68dcc265-45df-4e91-b082-6fe430ae69a1",
+     "teks": "Semut",
+     "emoji": "🐜",
+     "gambar": null
+    },
+    {
+     "id": "22c92949-525a-45ae-81df-6fbc5ef3899a",
+     "teks": "Sapi",
+     "emoji": "🐮",
+     "gambar": null
+    },
+    {
+     "id": "28e185eb-53ed-451d-9c02-8be32e4e972d",
+     "teks": "Kuda",
+     "emoji": "🐴",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "68dcc265-45df-4e91-b082-6fe430ae69a1"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang paling TINGGI?",
+   "teks_tts": "Mana yang paling tinggi?",
+   "emoji": "📏",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "e0051940-4adb-42b1-a006-9731b0718bbf",
+     "teks": "Jerapah",
+     "emoji": "🦒",
+     "gambar": null
+    },
+    {
+     "id": "e24c378d-fe09-4e0b-be25-0f8324a533c9",
+     "teks": "Kelinci",
+     "emoji": "🐰",
+     "gambar": null
+    },
+    {
+     "id": "135d8bdb-dc2f-45e5-bd81-e2e9de9e95ed",
+     "teks": "Ayam",
+     "emoji": "🐔",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e0051940-4adb-42b1-a006-9731b0718bbf"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Lanjutkan polanya: 🔴 🔵 🔴 🔵 …",
+   "teks_tts": "Merah, biru, merah, biru, lalu apa?",
+   "emoji": "🔁",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "29b0c7fd-4803-4f03-be24-4febfb74fd47",
+     "teks": "Merah",
+     "emoji": "🔴",
+     "gambar": null
+    },
+    {
+     "id": "110665da-932f-4c96-9bed-8bfb207f9a4c",
+     "teks": "Kuning",
+     "emoji": "🟡",
+     "gambar": null
+    },
+    {
+     "id": "a79a3df4-06f1-4efc-9f0d-b3b2db769dbe",
+     "teks": "Hijau",
+     "emoji": "🟢",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "29b0c7fd-4803-4f03-be24-4febfb74fd47"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Lanjutkan polanya: 🍎 🍌 🍎 🍌 …",
+   "teks_tts": "Apel, pisang, apel, pisang, lalu apa?",
+   "emoji": "🔁",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "0776cf2d-59f8-4495-813a-2e3f8ae6fbe9",
+     "teks": "Anggur",
+     "emoji": "🍇",
+     "gambar": null
+    },
+    {
+     "id": "fafe4957-2fc3-4461-951f-5cf41191aeb7",
+     "teks": "Apel",
+     "emoji": "🍎",
+     "gambar": null
+    },
+    {
+     "id": "e603c186-e291-4813-8922-7f94758a8534",
+     "teks": "Jeruk",
+     "emoji": "🍊",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "fafe4957-2fc3-4461-951f-5cf41191aeb7"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Lanjutkan polanya: ⭐ ⭐ 🌙 ⭐ ⭐ …",
+   "teks_tts": "Bintang, bintang, bulan, bintang, bintang, lalu apa?",
+   "emoji": "🔁",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "f6a40b2b-9db7-4a2f-a541-60a2f0dac3b6",
+     "teks": "Bintang",
+     "emoji": "⭐",
+     "gambar": null
+    },
+    {
+     "id": "849fcc12-8a33-4949-880d-32d9dfeda8cd",
+     "teks": "Bulan",
+     "emoji": "🌙",
+     "gambar": null
+    },
+    {
+     "id": "0c34c7b9-c082-4a62-8d98-e4a02cc6ffdb",
+     "teks": "Matahari",
+     "emoji": "☀️",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "849fcc12-8a33-4949-880d-32d9dfeda8cd"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Lanjutkan polanya: 🐱 🐶 🐶 🐱 🐶 🐶 …",
+   "teks_tts": "Kucing, anjing, anjing, kucing, anjing, anjing, lalu apa?",
+   "emoji": "🔁",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "7a81c474-1e0f-405a-8c42-fe24247a5c87",
+     "teks": "Kucing",
+     "emoji": "🐱",
+     "gambar": null
+    },
+    {
+     "id": "98a5639b-697e-4196-8e92-6fc6a9f7b140",
+     "teks": "Anjing",
+     "emoji": "🐶",
+     "gambar": null
+    },
+    {
+     "id": "a59ebdd9-9755-4cb8-8ce0-605afd93de6e",
+     "teks": "Kelinci",
+     "emoji": "🐰",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "7a81c474-1e0f-405a-8c42-fe24247a5c87"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kucing bersembunyi di BAWAH meja. Kucing ada di mana?",
+   "teks_tts": "Kucing bersembunyi di bawah meja. Kucing ada di atas, atau di bawah?",
+   "emoji": "🐱",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "5ea1c3f7-2eab-4837-8262-e9b1885d6f65",
+     "teks": "Di atas",
+     "emoji": "⬆️",
+     "gambar": null
+    },
+    {
+     "id": "18f0c4a3-4672-4716-9904-125342f4fc3f",
+     "teks": "Di bawah",
+     "emoji": "⬇️",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "18f0c4a3-4672-4716-9904-125342f4fc3f"
+  },
+  {
+   "kategori_id": "cd31b79e-e352-4ec1-92d5-61b537d5127d",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang lebih BERAT?",
+   "teks_tts": "Mana yang lebih berat, semangka atau sebutir anggur?",
+   "emoji": "⚖️",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "483dee46-91bc-4b8a-8868-b5052da7c710",
+     "teks": "Semangka",
+     "emoji": "🍉",
+     "gambar": null
+    },
+    {
+     "id": "f5f8e15a-89bd-4bea-984a-7dbb2b732952",
+     "teks": "Sebutir anggur",
+     "emoji": "🍇",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "483dee46-91bc-4b8a-8868-b5052da7c710"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana warna MERAH?",
+   "teks_tts": "Mana warna merah?",
+   "emoji": "🎨",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "c1b6827e-dfeb-445f-a49b-f30c303eb788",
+     "teks": "Hijau",
+     "emoji": "🟢",
+     "gambar": null
+    },
+    {
+     "id": "b1daece6-b179-476a-8112-dbb7876a9093",
+     "teks": "Biru",
+     "emoji": "🔵",
+     "gambar": null
+    },
+    {
+     "id": "e6fc6217-dd5a-45e0-9f82-f401dc5ce084",
+     "teks": "Merah",
+     "emoji": "🔴",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e6fc6217-dd5a-45e0-9f82-f401dc5ce084"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana warna KUNING?",
+   "teks_tts": "Mana warna kuning?",
+   "emoji": "🎨",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "6392ca8c-aea2-4cd9-b693-16a4297a0b64",
+     "teks": "Ungu",
+     "emoji": "🟣",
+     "gambar": null
+    },
+    {
+     "id": "5dc713c2-f57a-48dd-8883-1c14b31af7bd",
+     "teks": "Kuning",
+     "emoji": "🟡",
+     "gambar": null
+    },
+    {
+     "id": "644a64fd-2f76-45c1-82a5-9fd436b57b90",
+     "teks": "Merah",
+     "emoji": "🔴",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "5dc713c2-f57a-48dd-8883-1c14b31af7bd"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana warna BIRU?",
+   "teks_tts": "Mana warna biru?",
+   "emoji": "🎨",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "76cda54c-de1f-4ea7-a164-ff543a3dc765",
+     "teks": "Kuning",
+     "emoji": "🟡",
+     "gambar": null
+    },
+    {
+     "id": "b56e75a6-dd4a-4074-adf1-e5770deba1a5",
+     "teks": "Biru",
+     "emoji": "🔵",
+     "gambar": null
+    },
+    {
+     "id": "68734198-958a-492f-a515-3bb6f23c67fc",
+     "teks": "Oranye",
+     "emoji": "🟠",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "b56e75a6-dd4a-4074-adf1-e5770deba1a5"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana warna HIJAU?",
+   "teks_tts": "Mana warna hijau?",
+   "emoji": "🎨",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "98c2811f-d379-4242-90ec-6fb1326280d0",
+     "teks": "Hijau",
+     "emoji": "🟢",
+     "gambar": null
+    },
+    {
+     "id": "1bb042a3-33ab-43a8-ad63-e31a780cbe37",
+     "teks": "Cokelat",
+     "emoji": "🟤",
+     "gambar": null
+    },
+    {
+     "id": "6d21d628-084e-4959-8d3e-7b4dad87f288",
+     "teks": "Merah",
+     "emoji": "🔴",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "98c2811f-d379-4242-90ec-6fb1326280d0"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa warna pisang yang matang?",
+   "teks_tts": null,
+   "emoji": "🍌",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "abea2864-3dda-470c-a0ba-da2c559cdaf1",
+     "teks": "Kuning",
+     "emoji": "🟡",
+     "gambar": null
+    },
+    {
+     "id": "d99be823-2fb1-4df4-86b2-8723c413e00d",
+     "teks": "Biru",
+     "emoji": "🔵",
+     "gambar": null
+    },
+    {
+     "id": "60a6fc27-eae1-488c-90d6-9f49d62b3f94",
+     "teks": "Ungu",
+     "emoji": "🟣",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "abea2864-3dda-470c-a0ba-da2c559cdaf1"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa warna daun?",
+   "teks_tts": null,
+   "emoji": "🍃",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "cd669a4e-8c6e-4f88-adb0-1a3a0e6e69d2",
+     "teks": "Hijau",
+     "emoji": "🟢",
+     "gambar": null
+    },
+    {
+     "id": "88c3367d-ae97-413b-b994-d23a227d2771",
+     "teks": "Merah",
+     "emoji": "🔴",
+     "gambar": null
+    },
+    {
+     "id": "2b6b15e9-d649-4d7b-882e-4ca84f6d7f5a",
+     "teks": "Hitam",
+     "emoji": "⚫",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "cd669a4e-8c6e-4f88-adb0-1a3a0e6e69d2"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa warna langit saat cerah?",
+   "teks_tts": null,
+   "emoji": "☀️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "73315a19-3b32-40cd-845a-8c393504506c",
+     "teks": "Cokelat",
+     "emoji": "🟤",
+     "gambar": null
+    },
+    {
+     "id": "8062ce87-fcc8-4f63-b382-1e7ad7723e72",
+     "teks": "Biru",
+     "emoji": "🔵",
+     "gambar": null
+    },
+    {
+     "id": "a4f38bef-803d-4d23-b9ca-195c60854936",
+     "teks": "Ungu",
+     "emoji": "🟣",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "8062ce87-fcc8-4f63-b382-1e7ad7723e72"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa warna stroberi?",
+   "teks_tts": null,
+   "emoji": "🍓",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "f75d7c82-4995-4c3f-913c-86dfb9316bff",
+     "teks": "Merah",
+     "emoji": "🔴",
+     "gambar": null
+    },
+    {
+     "id": "fff00bef-d2c9-408b-806b-b16a062f288c",
+     "teks": "Hijau",
+     "emoji": "🟢",
+     "gambar": null
+    },
+    {
+     "id": "b7ba95d1-57d5-4737-b4c5-28d5d041cd19",
+     "teks": "Biru",
+     "emoji": "🔵",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "f75d7c82-4995-4c3f-913c-86dfb9316bff"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa warna terong?",
+   "teks_tts": null,
+   "emoji": "🍆",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "79090ddc-7608-4646-b3e9-8f397a291678",
+     "teks": "Kuning",
+     "emoji": "🟡",
+     "gambar": null
+    },
+    {
+     "id": "ad6d65c1-5b49-4d03-a2a8-8e2e123011f4",
+     "teks": "Ungu",
+     "emoji": "🟣",
+     "gambar": null
+    },
+    {
+     "id": "5ee1c93f-28c7-4c12-8fd3-7753c5f32da1",
+     "teks": "Putih",
+     "emoji": "⚪",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "ad6d65c1-5b49-4d03-a2a8-8e2e123011f4"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa warna wortel?",
+   "teks_tts": null,
+   "emoji": "🥕",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "7b19e455-9db6-4917-8254-5a92222bbb9a",
+     "teks": "Oranye",
+     "emoji": "🟠",
+     "gambar": null
+    },
+    {
+     "id": "a825c300-0c25-4185-bfd2-7e9cefacf1ad",
+     "teks": "Biru",
+     "emoji": "🔵",
+     "gambar": null
+    },
+    {
+     "id": "2db6bbb4-d3ff-4857-9589-3bf7ded58242",
+     "teks": "Hitam",
+     "emoji": "⚫",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "7b19e455-9db6-4917-8254-5a92222bbb9a"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Bendera Indonesia berwarna…",
+   "teks_tts": null,
+   "emoji": "🇮🇩",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "5b9a340d-9e21-45e4-a292-983847f22a3a",
+     "teks": "Merah dan putih",
+     "emoji": "🔴⚪",
+     "gambar": null
+    },
+    {
+     "id": "d030adf7-a96e-4c31-becf-59e5efdefaf3",
+     "teks": "Biru dan kuning",
+     "emoji": "🔵🟡",
+     "gambar": null
+    },
+    {
+     "id": "52ba76ce-7c0b-45a6-aef4-e5a28cd1a4cc",
+     "teks": "Hijau dan hitam",
+     "emoji": "🟢⚫",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "5b9a340d-9e21-45e4-a292-983847f22a3a"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Merah dicampur kuning menjadi warna…",
+   "teks_tts": "Cat merah dicampur cat kuning menjadi warna apa?",
+   "emoji": "🎨",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "e267c0ad-21ba-4bf1-87f4-0adbd51a38d0",
+     "teks": "Oranye",
+     "emoji": "🟠",
+     "gambar": null
+    },
+    {
+     "id": "884a689e-6991-433f-9336-00ddafa95d20",
+     "teks": "Hijau",
+     "emoji": "🟢",
+     "gambar": null
+    },
+    {
+     "id": "c77f9da9-9b02-4f8f-9977-20dddd22126d",
+     "teks": "Ungu",
+     "emoji": "🟣",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e267c0ad-21ba-4bf1-87f4-0adbd51a38d0"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Biru dicampur kuning menjadi warna…",
+   "teks_tts": "Cat biru dicampur cat kuning menjadi warna apa?",
+   "emoji": "🎨",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "a7f58092-b52c-4d4a-8363-10f75e892966",
+     "teks": "Merah",
+     "emoji": "🔴",
+     "gambar": null
+    },
+    {
+     "id": "8eb74cae-c239-473b-a76d-975db33e165b",
+     "teks": "Hijau",
+     "emoji": "🟢",
+     "gambar": null
+    },
+    {
+     "id": "026d8e8e-4646-47b4-a061-6c11b783ae2d",
+     "teks": "Cokelat",
+     "emoji": "🟤",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "8eb74cae-c239-473b-a76d-975db33e165b"
+  },
+  {
+   "kategori_id": "99698b42-5e74-460a-8371-97c6132a329c",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Lampu lalu lintas warna apa artinya BERHENTI?",
+   "teks_tts": "Lampu lalu lintas warna apa artinya berhenti?",
+   "emoji": "🚦",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "e4e05e91-eafc-481f-87f0-dc06f03fd98e",
+     "teks": "Merah",
+     "emoji": "🔴",
+     "gambar": null
+    },
+    {
+     "id": "193bbb9c-7244-4180-8fe2-2a3ce25b02e8",
+     "teks": "Hijau",
+     "emoji": "🟢",
+     "gambar": null
+    },
+    {
+     "id": "7eb0a5bf-2fcf-4ce8-8130-8d439d79ccdf",
+     "teks": "Kuning",
+     "emoji": "🟡",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e4e05e91-eafc-481f-87f0-dc06f03fd98e"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "tebak",
+   "pertanyaan": "Hewan apa ini?",
+   "teks_tts": "Hewan apa ini? Gajah, Kuda, atau Sapi?",
+   "emoji": "🐘",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "26307b79-ed15-41f8-a90f-a5de504c2105",
+     "teks": "Gajah",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "62859eca-e04f-4ef3-8b4d-8b764295d0fd",
+     "teks": "Kuda",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "46d3e540-cad0-479d-a08c-9ed359d9db2d",
+     "teks": "Sapi",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "26307b79-ed15-41f8-a90f-a5de504c2105"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "tebak",
+   "pertanyaan": "Hewan apa ini?",
+   "teks_tts": "Hewan apa ini? Jerapah, Zebra, atau Unta?",
+   "emoji": "🦒",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "142ef60d-e8c2-4bcb-a8d0-988a84cf6e47",
+     "teks": "Jerapah",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "9572ee4d-37a6-402d-90f5-41ac9b396954",
+     "teks": "Zebra",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "59504b8e-1321-49e5-bd3f-b5eb4ab32edf",
+     "teks": "Unta",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "142ef60d-e8c2-4bcb-a8d0-988a84cf6e47"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "tebak",
+   "pertanyaan": "Hewan apa ini?",
+   "teks_tts": "Hewan apa ini? Katak, Kura-kura, atau Ular?",
+   "emoji": "🐢",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "c2e0974c-149e-43eb-919a-ad472dc0f386",
+     "teks": "Katak",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "2fa2e20e-77fe-4495-935c-511b4ca000d3",
+     "teks": "Kura-kura",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "6d3e17e6-42d4-44d8-9991-38e7fb15c67a",
+     "teks": "Ular",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "2fa2e20e-77fe-4495-935c-511b4ca000d3"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "tebak",
+   "pertanyaan": "Hewan apa ini?",
+   "teks_tts": "Hewan apa ini? Bebek, Ayam, atau Burung?",
+   "emoji": "🐔",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "bbc4abcb-d907-45b5-a036-7b3c6f9ffe58",
+     "teks": "Bebek",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "c1fbebbd-53f0-4568-8977-647eebde1e52",
+     "teks": "Ayam",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "1532b3b0-3383-4a66-aee2-bcee5978d11a",
+     "teks": "Burung",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "c1fbebbd-53f0-4568-8977-647eebde1e52"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "tebak",
+   "pertanyaan": "Hewan apa ini?",
+   "teks_tts": "Hewan apa ini? Harimau, Singa, atau Kucing?",
+   "emoji": "🦁",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "e3106edf-68fb-432c-bf90-4a8b59f6f08d",
+     "teks": "Harimau",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "21920ede-7d16-471e-97f0-925286491a35",
+     "teks": "Singa",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "5bac6ad2-05fd-4cf3-b5ad-7609970820fb",
+     "teks": "Kucing",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "21920ede-7d16-471e-97f0-925286491a35"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "tebak",
+   "pertanyaan": "Hewan apa ini?",
+   "teks_tts": "Hewan apa ini? Monyet, Panda, atau Beruang?",
+   "emoji": "🐒",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "6f76cb2c-1c45-4905-9a9e-fbf59e86057e",
+     "teks": "Monyet",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "7258e47c-5c68-4ffb-af1e-ba8f68019714",
+     "teks": "Panda",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "31b41fd3-0121-455c-9b36-50504147b916",
+     "teks": "Beruang",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "6f76cb2c-1c45-4905-9a9e-fbf59e86057e"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Hewan apa yang bersuara \"mooo\"?",
+   "teks_tts": "Hewan apa yang bersuara mooo?",
+   "emoji": "🔊",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "eb29e881-708a-4335-a6a6-3cb3501e8fd7",
+     "teks": "Sapi",
+     "emoji": "🐮",
+     "gambar": null
+    },
+    {
+     "id": "bbadeda8-3a33-4d94-8549-4aa71828c146",
+     "teks": "Kambing",
+     "emoji": "🐐",
+     "gambar": null
+    },
+    {
+     "id": "c6035af9-40cb-40da-a847-3faf74c716a5",
+     "teks": "Ayam",
+     "emoji": "🐔",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "eb29e881-708a-4335-a6a6-3cb3501e8fd7"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Hewan apa yang bersuara \"kukuruyuk\"?",
+   "teks_tts": "Hewan apa yang bersuara kukuruyuk?",
+   "emoji": "🔊",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "837c0607-30d4-4905-99a5-c2211878bfa8",
+     "teks": "Bebek",
+     "emoji": "🦆",
+     "gambar": null
+    },
+    {
+     "id": "d5dc4aa7-f3a5-45bc-bf5d-f4ca31bce25f",
+     "teks": "Ayam jago",
+     "emoji": "🐓",
+     "gambar": null
+    },
+    {
+     "id": "85350af1-03a2-429a-bfa3-4855edce7739",
+     "teks": "Kucing",
+     "emoji": "🐱",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "d5dc4aa7-f3a5-45bc-bf5d-f4ca31bce25f"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Hewan apa yang bersuara \"guk guk\"?",
+   "teks_tts": "Hewan apa yang bersuara guk guk?",
+   "emoji": "🔊",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "9d004801-e507-4989-8ba4-bdcfad08a2d5",
+     "teks": "Anjing",
+     "emoji": "🐶",
+     "gambar": null
+    },
+    {
+     "id": "4016a0e8-9ab1-48b8-95ec-136acef37930",
+     "teks": "Sapi",
+     "emoji": "🐮",
+     "gambar": null
+    },
+    {
+     "id": "36ba9853-c06f-4b63-bddd-65dca654c0d6",
+     "teks": "Burung",
+     "emoji": "🐦",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "9d004801-e507-4989-8ba4-bdcfad08a2d5"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Hewan mana yang hidup di AIR?",
+   "teks_tts": "Hewan mana yang hidup di air?",
+   "emoji": "🌊",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "523db76a-55aa-4d84-8d4e-f9b972debe3b",
+     "teks": "Ikan",
+     "emoji": "🐟",
+     "gambar": null
+    },
+    {
+     "id": "28635e4e-4c68-49e9-b0ae-6c3ad81bef28",
+     "teks": "Kucing",
+     "emoji": "🐱",
+     "gambar": null
+    },
+    {
+     "id": "c5595ee4-71ae-4c14-add8-f7238a2e4579",
+     "teks": "Ayam",
+     "emoji": "🐔",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "523db76a-55aa-4d84-8d4e-f9b972debe3b"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Hewan mana yang bisa TERBANG?",
+   "teks_tts": "Hewan mana yang bisa terbang?",
+   "emoji": "☁️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "8e200867-d351-40fe-8aaf-e16291625fbf",
+     "teks": "Kupu-kupu",
+     "emoji": "🦋",
+     "gambar": null
+    },
+    {
+     "id": "68528ab5-f312-4ec0-b535-6375cc4ea597",
+     "teks": "Siput",
+     "emoji": "🐌",
+     "gambar": null
+    },
+    {
+     "id": "d3256200-e834-4df4-b295-b325ab8ef8cf",
+     "teks": "Kambing",
+     "emoji": "🐐",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "8e200867-d351-40fe-8aaf-e16291625fbf"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa makanan kesukaan kelinci?",
+   "teks_tts": null,
+   "emoji": "🐰",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "011b1cd9-6304-43ac-b72f-b8e2af56efcf",
+     "teks": "Wortel",
+     "emoji": "🥕",
+     "gambar": null
+    },
+    {
+     "id": "dee57744-7532-4908-9fb5-2a0b23ffafe5",
+     "teks": "Ikan",
+     "emoji": "🐟",
+     "gambar": null
+    },
+    {
+     "id": "2dab099d-45e5-45ea-9abb-ba93ef32be8e",
+     "teks": "Tulang",
+     "emoji": "🦴",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "011b1cd9-6304-43ac-b72f-b8e2af56efcf"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Hewan apa yang menghasilkan SUSU untuk kita minum?",
+   "teks_tts": "Hewan apa yang menghasilkan susu untuk kita minum?",
+   "emoji": "🥛",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "7b7259a8-cb7a-4ee7-bb29-0292d237769c",
+     "teks": "Sapi",
+     "emoji": "🐮",
+     "gambar": null
+    },
+    {
+     "id": "4020546d-2c3d-4ea4-b4aa-183df26eb9d7",
+     "teks": "Ayam",
+     "emoji": "🐔",
+     "gambar": null
+    },
+    {
+     "id": "92f07c9c-344d-4370-80c8-43c3aa4ce750",
+     "teks": "Ikan",
+     "emoji": "🐟",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "7b7259a8-cb7a-4ee7-bb29-0292d237769c"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Hewan apa yang membuat madu?",
+   "teks_tts": null,
+   "emoji": "🍯",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "6a74e1b1-30d5-420e-a240-0d47063c072e",
+     "teks": "Lebah",
+     "emoji": "🐝",
+     "gambar": null
+    },
+    {
+     "id": "526c986a-2796-4e79-8ad2-11848a8edf99",
+     "teks": "Semut",
+     "emoji": "🐜",
+     "gambar": null
+    },
+    {
+     "id": "6ebef3a6-275c-404d-a914-89b7ca2ddb53",
+     "teks": "Kupu-kupu",
+     "emoji": "🦋",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "6a74e1b1-30d5-420e-a240-0d47063c072e"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Telur ayam menetas menjadi…",
+   "teks_tts": "Telur ayam kalau menetas menjadi apa?",
+   "emoji": "🥚",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "5a3a745c-2600-4e1b-b05a-d3a3d63333b0",
+     "teks": "Anak ayam",
+     "emoji": "🐥",
+     "gambar": null
+    },
+    {
+     "id": "fd6fdcb5-8e01-46d1-8947-2d9997420c0c",
+     "teks": "Ikan",
+     "emoji": "🐟",
+     "gambar": null
+    },
+    {
+     "id": "0e781f1b-d525-4d0a-b731-3bd95c8cc4bf",
+     "teks": "Ulat",
+     "emoji": "🐛",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "5a3a745c-2600-4e1b-b05a-d3a3d63333b0"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kupu-kupu berasal dari…",
+   "teks_tts": "Kupu-kupu awalnya berasal dari apa?",
+   "emoji": "🦋",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "284210fa-c328-4131-8459-cb18f1c7c672",
+     "teks": "Ulat",
+     "emoji": "🐛",
+     "gambar": null
+    },
+    {
+     "id": "184a88ff-f35b-4968-a912-0811d1bdbb62",
+     "teks": "Ikan",
+     "emoji": "🐟",
+     "gambar": null
+    },
+    {
+     "id": "bf65c93b-0332-4768-89f0-27a66515c069",
+     "teks": "Telur ayam",
+     "emoji": "🥚",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "284210fa-c328-4131-8459-cb18f1c7c672"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Katak waktu kecil disebut…",
+   "teks_tts": null,
+   "emoji": "🐸",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "47a7a400-65dc-4e9f-b148-10b404b8f8f8",
+     "teks": "Kecebong",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "b5b35873-9a3c-42e0-97fd-ff5e3fe46228",
+     "teks": "Anak ayam",
+     "emoji": "🐥",
+     "gambar": null
+    },
+    {
+     "id": "8cccc175-3291-4ec2-b6a5-4e453a2289cd",
+     "teks": "Ulat",
+     "emoji": "🐛",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "47a7a400-65dc-4e9f-b148-10b404b8f8f8"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Hewan mana yang hidup di HUTAN?",
+   "teks_tts": "Hewan mana yang hidup di hutan?",
+   "emoji": "🌳",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "64e7f38b-a0fa-442c-bde4-eeceba69632b",
+     "teks": "Harimau",
+     "emoji": "🐯",
+     "gambar": null
+    },
+    {
+     "id": "8d0756a7-11cd-4879-9a5c-9a79fa7f0e63",
+     "teks": "Ikan paus",
+     "emoji": "🐳",
+     "gambar": null
+    },
+    {
+     "id": "fada6b64-0e4e-414e-8805-f2c2eb83e040",
+     "teks": "Ayam",
+     "emoji": "🐔",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "64e7f38b-a0fa-442c-bde4-eeceba69632b"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Hewan mana yang punya BELALAI?",
+   "teks_tts": "Hewan mana yang punya belalai?",
+   "emoji": "🔍",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "a4e4ae24-1831-4b7c-bd88-cd13c64a124f",
+     "teks": "Gajah",
+     "emoji": "🐘",
+     "gambar": null
+    },
+    {
+     "id": "659b795a-c40d-4dee-82e3-0c3e9766d821",
+     "teks": "Kuda",
+     "emoji": "🐴",
+     "gambar": null
+    },
+    {
+     "id": "83b303d4-d302-490f-b076-644572c20b42",
+     "teks": "Babi",
+     "emoji": "🐷",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "a4e4ae24-1831-4b7c-bd88-cd13c64a124f"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "benar_salah",
+   "pertanyaan": "Ikan bernapas di dalam air.",
+   "teks_tts": null,
+   "emoji": "🐟",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "benar_salah",
+   "pertanyaan": "Ayam bisa berenang di laut seperti ikan.",
+   "teks_tts": null,
+   "emoji": "🐔",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "salah"
+  },
+  {
+   "kategori_id": "b362ce0c-bba2-4e23-91f9-94bf7dbe9cfc",
+   "tipe": "benar_salah",
+   "pertanyaan": "Ular punya empat kaki.",
+   "teks_tts": null,
+   "emoji": "🐍",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "salah"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "tebak",
+   "pertanyaan": "Buah apa ini?",
+   "teks_tts": "Buah apa ini? Melon, Jeruk, atau Semangka?",
+   "emoji": "🍉",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "8fd2fd4e-8833-4aa7-8dec-f856a8e3721c",
+     "teks": "Melon",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "7e2f68ec-506d-4e19-a125-f916b1ded2af",
+     "teks": "Jeruk",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "21c312d5-886a-4fe8-9b26-9424c946f38f",
+     "teks": "Semangka",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "21c312d5-886a-4fe8-9b26-9424c946f38f"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "tebak",
+   "pertanyaan": "Buah apa ini?",
+   "teks_tts": "Buah apa ini? Pisang, Mangga, atau Nanas?",
+   "emoji": "🍌",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "20de5389-d963-45eb-a5bb-690ffd870f5b",
+     "teks": "Pisang",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "7ea077f6-683e-45ce-ab9e-3d40bf0b3ac4",
+     "teks": "Mangga",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "d498eecd-88fb-402f-a2fb-f8fdd404dd06",
+     "teks": "Nanas",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "20de5389-d963-45eb-a5bb-690ffd870f5b"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "tebak",
+   "pertanyaan": "Buah apa ini?",
+   "teks_tts": "Buah apa ini? Ceri, Stroberi, atau Anggur?",
+   "emoji": "🍇",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "993c6bdb-a8ea-42f2-9934-14401fcd64bb",
+     "teks": "Ceri",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "d0f4fecb-7406-4ce4-9eb9-216acde83683",
+     "teks": "Stroberi",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "dfa92a0a-caf7-43b8-b839-52abf0f3bd85",
+     "teks": "Anggur",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "dfa92a0a-caf7-43b8-b839-52abf0f3bd85"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "tebak",
+   "pertanyaan": "Buah apa ini?",
+   "teks_tts": "Buah apa ini? Kelapa, Nanas, atau Pisang?",
+   "emoji": "🍍",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "eccc073a-c20b-4fc8-9b46-921ae49bde9d",
+     "teks": "Kelapa",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "db7fdf64-7ba4-4e99-a09e-02cc317000f4",
+     "teks": "Nanas",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "27e1a4d7-c73d-40c0-96cc-11bcd9649639",
+     "teks": "Pisang",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "db7fdf64-7ba4-4e99-a09e-02cc317000f4"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "tebak",
+   "pertanyaan": "Sayur apa ini?",
+   "teks_tts": "Sayur apa ini? Terong, Wortel, atau Jagung?",
+   "emoji": "🥕",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "ead92a5a-3c9f-4555-905e-21d0ebe94fa4",
+     "teks": "Terong",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "0dcb3079-15a0-41b8-ade5-9076fbdc17d4",
+     "teks": "Wortel",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "ae9f691f-ce92-478c-85b6-792fba581986",
+     "teks": "Jagung",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "0dcb3079-15a0-41b8-ade5-9076fbdc17d4"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "tebak",
+   "pertanyaan": "Sayur apa ini?",
+   "teks_tts": "Sayur apa ini? Jagung, Tomat, atau Wortel?",
+   "emoji": "🌽",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "2a5930ff-0c0a-40f0-97a5-5648769f112d",
+     "teks": "Jagung",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "47937273-91d9-4dff-be04-3c299af0736d",
+     "teks": "Tomat",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "382587b1-fc04-42fd-9403-27856df4d445",
+     "teks": "Wortel",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "2a5930ff-0c0a-40f0-97a5-5648769f112d"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang termasuk BUAH?",
+   "teks_tts": "Mana yang termasuk buah?",
+   "emoji": "🧺",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "a716e943-ec6f-4c60-9ca0-d42bf733e30e",
+     "teks": "Apel",
+     "emoji": "🍎",
+     "gambar": null
+    },
+    {
+     "id": "2b6b5259-7ad8-4aa5-983e-310661e698a4",
+     "teks": "Wortel",
+     "emoji": "🥕",
+     "gambar": null
+    },
+    {
+     "id": "2331f2fb-008a-4b94-9515-9e58cd9e7e50",
+     "teks": "Brokoli",
+     "emoji": "🥦",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "a716e943-ec6f-4c60-9ca0-d42bf733e30e"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang termasuk SAYUR?",
+   "teks_tts": "Mana yang termasuk sayur?",
+   "emoji": "🧺",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "1a83a996-6ef5-44f3-a5f6-fb0d3235cb9e",
+     "teks": "Jeruk",
+     "emoji": "🍊",
+     "gambar": null
+    },
+    {
+     "id": "5e30d786-e400-40bb-b3c2-084f6c6471c7",
+     "teks": "Brokoli",
+     "emoji": "🥦",
+     "gambar": null
+    },
+    {
+     "id": "9bebf75d-5a40-43e8-abd7-6351632ab503",
+     "teks": "Pisang",
+     "emoji": "🍌",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "5e30d786-e400-40bb-b3c2-084f6c6471c7"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Buah mana yang rasanya ASAM?",
+   "teks_tts": "Buah mana yang rasanya asam?",
+   "emoji": "😝",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "5fb99b64-ff84-4e1c-baaa-57b37fa8d86f",
+     "teks": "Lemon",
+     "emoji": "🍋",
+     "gambar": null
+    },
+    {
+     "id": "9b52eb52-a689-4ccb-96d7-a73e58150f3f",
+     "teks": "Semangka",
+     "emoji": "🍉",
+     "gambar": null
+    },
+    {
+     "id": "96e74416-71ad-4483-b3e9-19656424f035",
+     "teks": "Pisang",
+     "emoji": "🍌",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "5fb99b64-ff84-4e1c-baaa-57b37fa8d86f"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana makanan yang SEHAT?",
+   "teks_tts": "Mana makanan yang sehat?",
+   "emoji": "💪",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "a13fdb5e-d85d-4547-a1fe-2756980cb8eb",
+     "teks": "Sayur dan buah",
+     "emoji": "🥦",
+     "gambar": null
+    },
+    {
+     "id": "a799270c-d180-4a31-8af0-b7c6137694ab",
+     "teks": "Permen terus-menerus",
+     "emoji": "🍬",
+     "gambar": null
+    },
+    {
+     "id": "193c937d-c745-43aa-ba8f-5de5e0abf23c",
+     "teks": "Minuman bersoda",
+     "emoji": "🥤",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "a13fdb5e-d85d-4547-a1fe-2756980cb8eb"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Minuman yang paling baik untuk tubuh adalah…",
+   "teks_tts": null,
+   "emoji": "🥵",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "6d19fce4-a98d-4a7d-8b46-54dbbea07190",
+     "teks": "Air putih",
+     "emoji": "💧",
+     "gambar": null
+    },
+    {
+     "id": "20c1c315-26a8-4177-870c-066d70b8127b",
+     "teks": "Minuman bersoda",
+     "emoji": "🥤",
+     "gambar": null
+    },
+    {
+     "id": "c6e1024d-6052-4118-b1b5-8aab1869e187",
+     "teks": "Kopi",
+     "emoji": "☕",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "6d19fce4-a98d-4a7d-8b46-54dbbea07190"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "benar_salah",
+   "pertanyaan": "Makan permen terlalu banyak bisa membuat gigi berlubang.",
+   "teks_tts": null,
+   "emoji": "🍭",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "benar_salah",
+   "pertanyaan": "Buah harus dicuci dulu sebelum dimakan.",
+   "teks_tts": null,
+   "emoji": "🍎",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kelapa tumbuh di pohon apa?",
+   "teks_tts": null,
+   "emoji": "🥥",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "79adef8c-43b8-4363-9cf6-d8b7e187cce8",
+     "teks": "Pohon kelapa",
+     "emoji": "🌴",
+     "gambar": null
+    },
+    {
+     "id": "064a2654-e903-4e0d-973b-f4bb573640e3",
+     "teks": "Pohon cabai",
+     "emoji": "🌶️",
+     "gambar": null
+    },
+    {
+     "id": "c040dc69-864e-4732-b29e-98cdc87345b2",
+     "teks": "Rumput",
+     "emoji": "🌿",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "79adef8c-43b8-4363-9cf6-d8b7e187cce8"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Nasi berasal dari tanaman…",
+   "teks_tts": "Nasi berasal dari tanaman apa?",
+   "emoji": "🍚",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "07e61f52-7733-4679-ac48-34e23736e22a",
+     "teks": "Padi",
+     "emoji": "🌾",
+     "gambar": null
+    },
+    {
+     "id": "969218f9-b859-4a00-8457-e4993ffd29eb",
+     "teks": "Jagung",
+     "emoji": "🌽",
+     "gambar": null
+    },
+    {
+     "id": "cd3a82e6-803e-443e-bff9-8dd251518bf6",
+     "teks": "Kelapa",
+     "emoji": "🥥",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "07e61f52-7733-4679-ac48-34e23736e22a"
+  },
+  {
+   "kategori_id": "8e138e6f-8cad-434f-b1be-0ce97efb039a",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Telur berasal dari hewan…",
+   "teks_tts": null,
+   "emoji": "🥚",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "4bcb5264-d753-441a-995c-2c9336e13840",
+     "teks": "Ayam",
+     "emoji": "🐔",
+     "gambar": null
+    },
+    {
+     "id": "af8363bc-d796-4d29-b8f5-e23661bdad71",
+     "teks": "Sapi",
+     "emoji": "🐮",
+     "gambar": null
+    },
+    {
+     "id": "2741fa39-b617-404d-b2f0-bd1ba0107ba2",
+     "teks": "Kucing",
+     "emoji": "🐱",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "4bcb5264-d753-441a-995c-2c9336e13840"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "tebak",
+   "pertanyaan": "Cuaca apa ini?",
+   "teks_tts": "Cuaca apa ini? Hujan, Cerah, atau Salju?",
+   "emoji": "🌧️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "58cf3a1e-08b7-4946-b26d-0a5b6d49125d",
+     "teks": "Hujan",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "a0799baf-8560-4db7-89d3-06d93810e9b0",
+     "teks": "Cerah",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "10c86fb0-ec20-4643-892a-f7cda009a2ab",
+     "teks": "Salju",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "58cf3a1e-08b7-4946-b26d-0a5b6d49125d"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "tebak",
+   "pertanyaan": "Cuaca apa ini?",
+   "teks_tts": "Cuaca apa ini? Hujan, Cerah, atau Berangin?",
+   "emoji": "☀️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "1f04d9fd-b8f1-4a71-bf11-c1557de54029",
+     "teks": "Hujan",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "ff67dbc3-f455-48fb-a786-3ca4aa81fd09",
+     "teks": "Cerah",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "fef8b067-ef3f-4b61-b15b-ea4aa3b81eaa",
+     "teks": "Berangin",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "ff67dbc3-f455-48fb-a786-3ca4aa81fd09"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kalau hujan, kita memakai…",
+   "teks_tts": null,
+   "emoji": "🌧️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "80b536a3-ef0d-4ab2-8c07-73dc1088e414",
+     "teks": "Payung",
+     "emoji": "☂️",
+     "gambar": null
+    },
+    {
+     "id": "2b9a703f-70f4-45fe-ae72-859f3d390aa9",
+     "teks": "Kacamata hitam",
+     "emoji": "🕶️",
+     "gambar": null
+    },
+    {
+     "id": "8bd6f3f3-c82f-4cb8-b8ab-70f8d2d39d86",
+     "teks": "Baju renang",
+     "emoji": "👙",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "80b536a3-ef0d-4ab2-8c07-73dc1088e414"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Matahari terbit di waktu…",
+   "teks_tts": null,
+   "emoji": "☀️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "c9a8a42b-97ce-43fc-923e-e5e109a76392",
+     "teks": "Pagi",
+     "emoji": "🐓",
+     "gambar": null
+    },
+    {
+     "id": "ac82b3d9-7c2c-42df-b4f2-a30c0fc14faa",
+     "teks": "Malam",
+     "emoji": "🦉",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "c9a8a42b-97ce-43fc-923e-e5e109a76392"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kapan kita bisa melihat bulan dan bintang?",
+   "teks_tts": null,
+   "emoji": "✨",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "83c1bb58-3bef-410e-b9fa-8b7dcf6d83e2",
+     "teks": "Malam hari",
+     "emoji": "🌙",
+     "gambar": null
+    },
+    {
+     "id": "1bfbe502-5003-4de2-8749-2f5bd89b01db",
+     "teks": "Siang hari",
+     "emoji": "☀️",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "83c1bb58-3bef-410e-b9fa-8b7dcf6d83e2"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa yang dibutuhkan tanaman supaya tumbuh?",
+   "teks_tts": null,
+   "emoji": "🌱",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "f7fe2c87-c8cf-4187-af79-8e19607333a6",
+     "teks": "Air dan cahaya matahari",
+     "emoji": "💧",
+     "gambar": null
+    },
+    {
+     "id": "6ca96d0c-5036-4fed-b820-f3f19359e32f",
+     "teks": "Permen",
+     "emoji": "🍬",
+     "gambar": null
+    },
+    {
+     "id": "6287ac51-9d47-442e-bfd4-36f9b898edc8",
+     "teks": "Mainan",
+     "emoji": "🧸",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "f7fe2c87-c8cf-4187-af79-8e19607333a6"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Setelah hujan, kadang muncul…",
+   "teks_tts": null,
+   "emoji": "🌧️",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "0c53480e-ccfd-45e2-bd30-025f317a5828",
+     "teks": "Pelangi",
+     "emoji": "🌈",
+     "gambar": null
+    },
+    {
+     "id": "09aa634b-8ebc-4c11-be06-3c6ebadf1581",
+     "teks": "Salju",
+     "emoji": "❄️",
+     "gambar": null
+    },
+    {
+     "id": "77eedd57-3542-469a-a3d7-2616d10535b9",
+     "teks": "Bulan",
+     "emoji": "🌙",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "0c53480e-ccfd-45e2-bd30-025f317a5828"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Es batu kalau kena panas akan…",
+   "teks_tts": "Es batu kalau kena panas akan jadi apa?",
+   "emoji": "🧊",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "eb96b39d-48e9-468d-a1f0-80952970e186",
+     "teks": "Mencair",
+     "emoji": "💧",
+     "gambar": null
+    },
+    {
+     "id": "1a9cf5e1-d2c5-45c1-93fe-6edc0dadb4fd",
+     "teks": "Membesar",
+     "emoji": "⬆️",
+     "gambar": null
+    },
+    {
+     "id": "fd7bc26f-b6dd-4d90-b868-9ced769e3987",
+     "teks": "Terbang",
+     "emoji": "🎈",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "eb96b39d-48e9-468d-a1f0-80952970e186"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Benda mana yang TERAPUNG di air?",
+   "teks_tts": "Benda mana yang terapung di air?",
+   "emoji": "🌊",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "8f10aa30-9228-41f4-866b-ce3be0b05081",
+     "teks": "Bebek karet",
+     "emoji": "🦆",
+     "gambar": null
+    },
+    {
+     "id": "e4b5395e-eef8-416c-8510-4bff14e8ca06",
+     "teks": "Batu bata",
+     "emoji": "🧱",
+     "gambar": null
+    },
+    {
+     "id": "e58eda6e-97ff-4f62-90a2-e612126567e4",
+     "teks": "Paku",
+     "emoji": "🔩",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "8f10aa30-9228-41f4-866b-ce3be0b05081"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Bagian tanaman yang ada di dalam tanah adalah…",
+   "teks_tts": null,
+   "emoji": "🌱",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "d15d21d3-841d-4716-9c0c-72240e1713b4",
+     "teks": "Akar",
+     "emoji": "🥕",
+     "gambar": null
+    },
+    {
+     "id": "4177e985-7a74-48e1-a3ef-f3c95b258128",
+     "teks": "Bunga",
+     "emoji": "🌸",
+     "gambar": null
+    },
+    {
+     "id": "16bdf2ed-6093-41f6-9633-df93d8c98a3f",
+     "teks": "Daun",
+     "emoji": "🍃",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "d15d21d3-841d-4716-9c0c-72240e1713b4"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kita tinggal di planet…",
+   "teks_tts": null,
+   "emoji": "🔭",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "9941d4fa-9b68-4051-9871-8686a14dbe3c",
+     "teks": "Bumi",
+     "emoji": "🌍",
+     "gambar": null
+    },
+    {
+     "id": "9ea6cf56-b35c-4aa2-b6f0-602e0554a716",
+     "teks": "Bulan",
+     "emoji": "🌙",
+     "gambar": null
+    },
+    {
+     "id": "7f3c84f9-4cec-4f7c-b9ad-64e873c59898",
+     "teks": "Matahari",
+     "emoji": "☀️",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "9941d4fa-9b68-4051-9871-8686a14dbe3c"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "benar_salah",
+   "pertanyaan": "Air hujan turun dari awan.",
+   "teks_tts": null,
+   "emoji": "☁️",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "benar_salah",
+   "pertanyaan": "Matahari bersinar di malam hari.",
+   "teks_tts": null,
+   "emoji": "☀️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "salah"
+  },
+  {
+   "kategori_id": "18e9b9f4-7b74-4a6e-b6c4-f4b7472aa262",
+   "tipe": "benar_salah",
+   "pertanyaan": "Pohon membuat udara menjadi segar.",
+   "teks_tts": null,
+   "emoji": "🌳",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "tebak",
+   "pertanyaan": "Bagian tubuh apa ini?",
+   "teks_tts": "Bagian tubuh apa ini? Mata, Telinga, atau Hidung?",
+   "emoji": "👁️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "d96b6524-0a30-4bbf-a0dc-65aa342194e9",
+     "teks": "Mata",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "ac3e674f-733b-40f6-99e0-ba54e781a9e0",
+     "teks": "Telinga",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "a03ab7ea-9c35-4fa9-8230-d1144a80f4b9",
+     "teks": "Hidung",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "d96b6524-0a30-4bbf-a0dc-65aa342194e9"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "tebak",
+   "pertanyaan": "Bagian tubuh apa ini?",
+   "teks_tts": "Bagian tubuh apa ini? Mulut, Telinga, atau Mata?",
+   "emoji": "👂",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "adddebfb-f4a1-4071-8f52-db98ca26d994",
+     "teks": "Mulut",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "0ba303b6-f1c6-4584-9c3e-fdb2c33fe9b9",
+     "teks": "Telinga",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "ab15f01c-859b-47a2-a649-247794b3425c",
+     "teks": "Mata",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "0ba303b6-f1c6-4584-9c3e-fdb2c33fe9b9"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "tebak",
+   "pertanyaan": "Bagian tubuh apa ini?",
+   "teks_tts": "Bagian tubuh apa ini? Kaki, Tangan, atau Hidung?",
+   "emoji": "👃",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "2c3a1e15-53e7-4b8f-b65e-315bd9ae1703",
+     "teks": "Kaki",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "d38fa59c-acc1-41be-a722-9158e268b709",
+     "teks": "Tangan",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "cbf3166f-500e-4e75-b97d-5391e9c101e7",
+     "teks": "Hidung",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "cbf3166f-500e-4e75-b97d-5391e9c101e7"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Untuk MELIHAT, kita memakai…",
+   "teks_tts": "Untuk melihat, kita memakai apa?",
+   "emoji": "🌈",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "9a67e4d4-92a8-4559-8a06-77c58ad80d7c",
+     "teks": "Mata",
+     "emoji": "👁️",
+     "gambar": null
+    },
+    {
+     "id": "50e89bd4-cc64-47a4-b33b-46799d23608b",
+     "teks": "Telinga",
+     "emoji": "👂",
+     "gambar": null
+    },
+    {
+     "id": "e08356f7-004f-4273-9fb2-76d267374c56",
+     "teks": "Kaki",
+     "emoji": "🦶",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "9a67e4d4-92a8-4559-8a06-77c58ad80d7c"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Untuk MENDENGAR, kita memakai…",
+   "teks_tts": "Untuk mendengar, kita memakai apa?",
+   "emoji": "🎵",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "4ea628c3-8f36-4015-bd3a-a7c6a327fe0a",
+     "teks": "Hidung",
+     "emoji": "👃",
+     "gambar": null
+    },
+    {
+     "id": "9c0adbd8-07de-4417-9bd3-1da673c8bcca",
+     "teks": "Telinga",
+     "emoji": "👂",
+     "gambar": null
+    },
+    {
+     "id": "ab4ba161-b554-4335-b6aa-43d2c04f14d8",
+     "teks": "Tangan",
+     "emoji": "✋",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "9c0adbd8-07de-4417-9bd3-1da673c8bcca"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Untuk MENCIUM bau bunga, kita memakai…",
+   "teks_tts": "Untuk mencium bau bunga, kita memakai apa?",
+   "emoji": "🌸",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "2c1afcfa-1943-4736-b321-8e0f590994c7",
+     "teks": "Hidung",
+     "emoji": "👃",
+     "gambar": null
+    },
+    {
+     "id": "bbcbc909-4971-4f08-b76e-d6da9fe2438a",
+     "teks": "Mata",
+     "emoji": "👁️",
+     "gambar": null
+    },
+    {
+     "id": "32f10558-95ff-413a-b38c-497ed3dc3ede",
+     "teks": "Kaki",
+     "emoji": "🦶",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "2c1afcfa-1943-4736-b321-8e0f590994c7"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Untuk BERJALAN, kita memakai…",
+   "teks_tts": "Untuk berjalan, kita memakai apa?",
+   "emoji": "🚶",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "1ace8d19-8e33-4af3-bb11-0f33c66fa2e4",
+     "teks": "Kaki",
+     "emoji": "🦶",
+     "gambar": null
+    },
+    {
+     "id": "f9ec829a-3faf-4031-abd2-5fd044430deb",
+     "teks": "Telinga",
+     "emoji": "👂",
+     "gambar": null
+    },
+    {
+     "id": "4600c5d7-b4e8-4d73-8680-4c8240c90621",
+     "teks": "Hidung",
+     "emoji": "👃",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "1ace8d19-8e33-4af3-bb11-0f33c66fa2e4"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Rasa manis, asin, asam kita rasakan dengan…",
+   "teks_tts": null,
+   "emoji": "🍭",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "69403b3c-b6e1-4d74-9d26-7d3a30d73838",
+     "teks": "Lidah",
+     "emoji": "👅",
+     "gambar": null
+    },
+    {
+     "id": "5dbece23-a32d-4432-b146-57603fba98e4",
+     "teks": "Rambut",
+     "emoji": "💇",
+     "gambar": null
+    },
+    {
+     "id": "b1b2711b-48e8-4cf5-9a85-be22bd94c410",
+     "teks": "Kuku",
+     "emoji": "💅",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "69403b3c-b6e1-4d74-9d26-7d3a30d73838"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kita punya berapa mata?",
+   "teks_tts": null,
+   "emoji": "👀",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "0dcf4aa4-a5b3-4aa8-bfe9-1207cd4fbc7e",
+     "teks": "1",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "55a4d285-d6ac-4379-a16a-841bd7ba942b",
+     "teks": "2",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "4f45060b-13b4-496c-a8da-5ca14b5f670b",
+     "teks": "3",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "55a4d285-d6ac-4379-a16a-841bd7ba942b"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Gigi kita gunakan untuk…",
+   "teks_tts": null,
+   "emoji": "🦷",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "9456507e-bbd5-4579-8bff-a0bfa3768df1",
+     "teks": "Mengunyah makanan",
+     "emoji": "🍎",
+     "gambar": null
+    },
+    {
+     "id": "7833e58c-6f69-4663-985d-100c419f4c6e",
+     "teks": "Melihat",
+     "emoji": "👁️",
+     "gambar": null
+    },
+    {
+     "id": "c20ae11f-1690-43a2-8ea1-0b8474299b71",
+     "teks": "Berjalan",
+     "emoji": "🚶",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "9456507e-bbd5-4579-8bff-a0bfa3768df1"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Rasa gula itu…",
+   "teks_tts": "Rasa gula itu manis, pahit, atau asin?",
+   "emoji": "🍬",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "d031b92b-8632-4217-9a09-84cf8f7d02e0",
+     "teks": "Manis",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "3cc9bebe-c87f-4490-9ebf-2679a8c2ab3e",
+     "teks": "Pahit",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "67666c30-f15e-4ce0-87ba-1d89d4d08c33",
+     "teks": "Asin",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "d031b92b-8632-4217-9a09-84cf8f7d02e0"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Rasa garam itu…",
+   "teks_tts": "Rasa garam itu manis, asin, atau asam?",
+   "emoji": "🧂",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "d81a44fb-b296-40a5-8e42-03bcf280df0d",
+     "teks": "Manis",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "18798251-7943-41ee-acd9-11d378969b75",
+     "teks": "Asin",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "8f179646-7113-421e-a91c-c620001783bc",
+     "teks": "Asam",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "18798251-7943-41ee-acd9-11d378969b75"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "benar_salah",
+   "pertanyaan": "Kita mendengar suara dengan mata.",
+   "teks_tts": null,
+   "emoji": "👁️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "salah"
+  },
+  {
+   "kategori_id": "653d213e-3940-46d5-bb11-77c165779ee9",
+   "tipe": "benar_salah",
+   "pertanyaan": "Kulit bisa merasakan dingin dan panas.",
+   "teks_tts": null,
+   "emoji": "✋",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "687f18c4-0a4a-4f76-8406-2f17157189d7",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Sebelum makan, kita harus…",
+   "teks_tts": null,
+   "emoji": "🍽️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "69942224-efef-4f57-bd48-d7e7eca64110",
+     "teks": "Cuci tangan",
+     "emoji": "🧼",
+     "gambar": null
+    },
+    {
+     "id": "18849389-7194-401f-ac7e-1bb299165c8c",
+     "teks": "Bermain tanah",
+     "emoji": "🟤",
+     "gambar": null
+    },
+    {
+     "id": "20fa408c-f37d-4cce-94a2-b92dcd7e5742",
+     "teks": "Tidur",
+     "emoji": "😴",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "69942224-efef-4f57-bd48-d7e7eca64110"
+  },
+  {
+   "kategori_id": "687f18c4-0a4a-4f76-8406-2f17157189d7",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Untuk menyikat gigi, kita memakai…",
+   "teks_tts": "Untuk menyikat gigi, kita memakai apa?",
+   "emoji": "🦷",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "e9994a2a-889f-48eb-a744-42a9cb97ab0d",
+     "teks": "Sikat gigi",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "63820851-245f-40e7-a27e-b9289575a63e",
+     "teks": "Sisir",
+     "emoji": "💇",
+     "gambar": null
+    },
+    {
+     "id": "a65f9908-ef83-4946-892c-c56053855d8f",
+     "teks": "Sendok",
+     "emoji": "🥄",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e9994a2a-889f-48eb-a744-42a9cb97ab0d"
+  },
+  {
+   "kategori_id": "687f18c4-0a4a-4f76-8406-2f17157189d7",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Membuang sampah yang benar di…",
+   "teks_tts": null,
+   "emoji": "🥤",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "f4c9006f-7f17-43eb-9a90-780962e165da",
+     "teks": "Tempat sampah",
+     "emoji": "🗑️",
+     "gambar": null
+    },
+    {
+     "id": "0d10cd57-d192-4379-ab15-27f4c5cee794",
+     "teks": "Sungai",
+     "emoji": "🌊",
+     "gambar": null
+    },
+    {
+     "id": "2e12cdc5-a95d-48d8-b406-84fab7ecefe5",
+     "teks": "Jalan",
+     "emoji": "🛣️",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "f4c9006f-7f17-43eb-9a90-780962e165da"
+  },
+  {
+   "kategori_id": "687f18c4-0a4a-4f76-8406-2f17157189d7",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Saat batuk atau bersin, kita menutup mulut dengan…",
+   "teks_tts": null,
+   "emoji": "🤧",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "164260ae-4857-4dd8-8842-431b88873eec",
+     "teks": "Siku atau tisu",
+     "emoji": "💪",
+     "gambar": null
+    },
+    {
+     "id": "9699a4c8-2874-41d7-b554-3d6ea992396c",
+     "teks": "Tidak perlu ditutup",
+     "emoji": "😮",
+     "gambar": null
+    },
+    {
+     "id": "0b259451-4019-4671-ae0f-1e0ec718b76d",
+     "teks": "Tangan teman",
+     "emoji": "🤝",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "164260ae-4857-4dd8-8842-431b88873eec"
+  },
+  {
+   "kategori_id": "687f18c4-0a4a-4f76-8406-2f17157189d7",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Berapa kali sehari kita menyikat gigi?",
+   "teks_tts": null,
+   "emoji": "🦷",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "eafa4545-98a5-4ba3-b167-04f21ae12d95",
+     "teks": "Tidak pernah",
+     "emoji": "🙅",
+     "gambar": null
+    },
+    {
+     "id": "f6ae5d98-53c9-49dc-81bb-4342854de6cf",
+     "teks": "2 kali, pagi dan malam",
+     "emoji": "🌅",
+     "gambar": null
+    },
+    {
+     "id": "55d872b9-ec55-4c6f-ab85-8ba63defd7b0",
+     "teks": "Sekali seminggu",
+     "emoji": "📅",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "f6ae5d98-53c9-49dc-81bb-4342854de6cf"
+  },
+  {
+   "kategori_id": "687f18c4-0a4a-4f76-8406-2f17157189d7",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Supaya badan kuat dan sehat, kita…",
+   "teks_tts": null,
+   "emoji": "💪",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "969a0e55-bdc2-47a5-8b5f-06ccd512ca8f",
+     "teks": "Olahraga",
+     "emoji": "🤸",
+     "gambar": null
+    },
+    {
+     "id": "5bc0a7cc-fb13-471c-853c-245ec3ff9874",
+     "teks": "Bermain HP terus",
+     "emoji": "📱",
+     "gambar": null
+    },
+    {
+     "id": "ce0a4eab-6cb6-4e0c-8fe4-0e46c29268df",
+     "teks": "Tidak mau makan",
+     "emoji": "🙅",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "969a0e55-bdc2-47a5-8b5f-06ccd512ca8f"
+  },
+  {
+   "kategori_id": "687f18c4-0a4a-4f76-8406-2f17157189d7",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kuku yang panjang sebaiknya…",
+   "teks_tts": null,
+   "emoji": "💅",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "30b84a81-99bf-47a8-8359-4fd5f6ac84c5",
+     "teks": "Dipotong",
+     "emoji": "✂️",
+     "gambar": null
+    },
+    {
+     "id": "c409d18a-115e-4f68-8e86-be61c3df3063",
+     "teks": "Digigit",
+     "emoji": "😬",
+     "gambar": null
+    },
+    {
+     "id": "16d8e16c-9e6f-431a-b4fd-0fcca40d7bcf",
+     "teks": "Dibiarkan",
+     "emoji": "🤷",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "30b84a81-99bf-47a8-8359-4fd5f6ac84c5"
+  },
+  {
+   "kategori_id": "687f18c4-0a4a-4f76-8406-2f17157189d7",
+   "tipe": "benar_salah",
+   "pertanyaan": "Mandi dua kali sehari membuat badan bersih.",
+   "teks_tts": null,
+   "emoji": "🛁",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "687f18c4-0a4a-4f76-8406-2f17157189d7",
+   "tipe": "benar_salah",
+   "pertanyaan": "Tidur malam terlalu larut itu baik untuk anak.",
+   "teks_tts": null,
+   "emoji": "🌙",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "salah"
+  },
+  {
+   "kategori_id": "687f18c4-0a4a-4f76-8406-2f17157189d7",
+   "tipe": "benar_salah",
+   "pertanyaan": "Setelah buang air, kita mencuci tangan dengan sabun.",
+   "teks_tts": null,
+   "emoji": "🧼",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  },
+  {
+   "kategori_id": "687f18c4-0a4a-4f76-8406-2f17157189d7",
+   "tipe": "benar_salah",
+   "pertanyaan": "Kalau sakit, kita minum obat sendiri tanpa orang dewasa.",
+   "teks_tts": null,
+   "emoji": "💊",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "salah"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "tebak",
+   "pertanyaan": "Kendaraan apa ini?",
+   "teks_tts": "Kendaraan apa ini? Mobil, Kereta, atau Sepeda?",
+   "emoji": "🚲",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "df08e8ed-bd09-4262-aedd-fa1cc747b2e9",
+     "teks": "Mobil",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "5f6bc5ea-d92e-4ce7-b100-e1ea5cdd36ae",
+     "teks": "Kereta",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "2d8fc527-19dd-4f59-b6c0-313bd4bfccc3",
+     "teks": "Sepeda",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "2d8fc527-19dd-4f59-b6c0-313bd4bfccc3"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "tebak",
+   "pertanyaan": "Kendaraan apa ini?",
+   "teks_tts": "Kendaraan apa ini? Pesawat, Kapal, atau Bus?",
+   "emoji": "✈️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "98de4230-ce05-4d49-9379-efe6a76e3541",
+     "teks": "Pesawat",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "8b011303-a51c-4358-a17e-5bf31c8cc1cb",
+     "teks": "Kapal",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "e9d33bdf-af51-4ea1-9151-277a7625ace1",
+     "teks": "Bus",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "98de4230-ce05-4d49-9379-efe6a76e3541"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "tebak",
+   "pertanyaan": "Kendaraan apa ini?",
+   "teks_tts": "Kendaraan apa ini? Kapal laut, Motor, atau Pesawat?",
+   "emoji": "🚢",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "6f2c984e-e3ce-4c17-bcd6-014a028aeebe",
+     "teks": "Kapal laut",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "42cc0dd4-e838-4c26-add6-d536ecdd62f3",
+     "teks": "Motor",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "b886f542-46b4-4a3c-a391-be2cf85b9037",
+     "teks": "Pesawat",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "6f2c984e-e3ce-4c17-bcd6-014a028aeebe"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "tebak",
+   "pertanyaan": "Kendaraan apa ini?",
+   "teks_tts": "Kendaraan apa ini? Mobil pemadam kebakaran, Bus, atau Ambulans?",
+   "emoji": "🚒",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "47124080-76d0-4d29-a35e-8a23f7b5dd40",
+     "teks": "Mobil pemadam kebakaran",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "c0481ee2-c784-41fa-af36-6b7bf4bba956",
+     "teks": "Bus",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "2d5309d8-9dfa-4020-abe7-60b6b7241ff8",
+     "teks": "Ambulans",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "47124080-76d0-4d29-a35e-8a23f7b5dd40"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kendaraan mana yang berjalan di LAUT?",
+   "teks_tts": "Kendaraan mana yang berjalan di laut?",
+   "emoji": "🌊",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "90151f9f-68e5-45f6-bd34-cfedf1eb1636",
+     "teks": "Kapal",
+     "emoji": "🚢",
+     "gambar": null
+    },
+    {
+     "id": "2d5e9da8-6a16-414b-ae0a-3a88063cf308",
+     "teks": "Mobil",
+     "emoji": "🚗",
+     "gambar": null
+    },
+    {
+     "id": "1c7ac03a-23a4-4080-8c5e-eb7d183ae941",
+     "teks": "Kereta",
+     "emoji": "🚆",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "90151f9f-68e5-45f6-bd34-cfedf1eb1636"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kendaraan mana yang terbang di UDARA?",
+   "teks_tts": "Kendaraan mana yang terbang di udara?",
+   "emoji": "☁️",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "112b38d5-0785-4c2f-9929-d24261ebd7b4",
+     "teks": "Sepeda",
+     "emoji": "🚲",
+     "gambar": null
+    },
+    {
+     "id": "6e03360f-a5d5-4e28-8aa5-d40a6e653bc3",
+     "teks": "Helikopter",
+     "emoji": "🚁",
+     "gambar": null
+    },
+    {
+     "id": "14dfe75a-6d57-442b-87c4-63baff2e6614",
+     "teks": "Bus",
+     "emoji": "🚌",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "6e03360f-a5d5-4e28-8aa5-d40a6e653bc3"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kendaraan yang mengangkut orang sakit adalah…",
+   "teks_tts": null,
+   "emoji": "🏥",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "9ee75fa7-ab6b-4c53-b317-8ad8028d069d",
+     "teks": "Ambulans",
+     "emoji": "🚑",
+     "gambar": null
+    },
+    {
+     "id": "b2d44f11-e573-465d-b138-2f4d0b9c9f1f",
+     "teks": "Truk sampah",
+     "emoji": "🚛",
+     "gambar": null
+    },
+    {
+     "id": "7e06a7e5-ada2-40f7-a01f-d691bd531578",
+     "teks": "Becak",
+     "emoji": "🚲",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "9ee75fa7-ab6b-4c53-b317-8ad8028d069d"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Siapa yang mengobati orang sakit?",
+   "teks_tts": null,
+   "emoji": "🤒",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "c426f65b-a69a-484c-9ea0-e7cf6e256209",
+     "teks": "Dokter",
+     "emoji": "👨‍⚕️",
+     "gambar": null
+    },
+    {
+     "id": "1ca3d424-4e9a-46ef-afe3-e5e171055d66",
+     "teks": "Petani",
+     "emoji": "👨‍🌾",
+     "gambar": null
+    },
+    {
+     "id": "ea7cc0f0-945a-4f82-8101-99a72b01d0ae",
+     "teks": "Pilot",
+     "emoji": "👨‍✈️",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "c426f65b-a69a-484c-9ea0-e7cf6e256209"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Siapa yang memadamkan api kebakaran?",
+   "teks_tts": null,
+   "emoji": "🔥",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "7f0035b3-c21e-481e-9303-23aba6ec41f3",
+     "teks": "Pemadam kebakaran",
+     "emoji": "👨‍🚒",
+     "gambar": null
+    },
+    {
+     "id": "bffaad25-c2b4-4f0e-9840-d2b466cf3504",
+     "teks": "Guru",
+     "emoji": "👩‍🏫",
+     "gambar": null
+    },
+    {
+     "id": "98ed17b6-2a78-4284-9cc4-d83e5c584057",
+     "teks": "Koki",
+     "emoji": "👨‍🍳",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "7f0035b3-c21e-481e-9303-23aba6ec41f3"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Siapa yang menanam padi di sawah?",
+   "teks_tts": null,
+   "emoji": "🌾",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "e6917cc8-f9ee-4155-934f-4d299e5c8054",
+     "teks": "Petani",
+     "emoji": "👨‍🌾",
+     "gambar": null
+    },
+    {
+     "id": "f834866d-4827-4e0c-b5c8-54a17460a4f9",
+     "teks": "Polisi",
+     "emoji": "👮",
+     "gambar": null
+    },
+    {
+     "id": "4997efcb-a5a7-42d8-8f47-acf0c22398a3",
+     "teks": "Dokter",
+     "emoji": "👩‍⚕️",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e6917cc8-f9ee-4155-934f-4d299e5c8054"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Siapa yang mengajar di sekolah?",
+   "teks_tts": null,
+   "emoji": "🏫",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "4c44f51a-8a4b-4861-b7ec-b71e40e40801",
+     "teks": "Guru",
+     "emoji": "👩‍🏫",
+     "gambar": null
+    },
+    {
+     "id": "affa2e89-fba0-466f-9ebc-ded4475521ec",
+     "teks": "Pilot",
+     "emoji": "👨‍✈️",
+     "gambar": null
+    },
+    {
+     "id": "008fc264-46a4-4c7b-909e-53e992764c78",
+     "teks": "Nelayan",
+     "emoji": "🎣",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "4c44f51a-8a4b-4861-b7ec-b71e40e40801"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Siapa yang menerbangkan pesawat?",
+   "teks_tts": null,
+   "emoji": "✈️",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "09a646fc-614d-4f63-a1d6-d88dc904d8d0",
+     "teks": "Pilot",
+     "emoji": "👨‍✈️",
+     "gambar": null
+    },
+    {
+     "id": "96733d93-de77-4583-9dd1-c110acba0d9d",
+     "teks": "Petani",
+     "emoji": "👨‍🌾",
+     "gambar": null
+    },
+    {
+     "id": "0e82867c-686e-404d-a7fa-227f1d31d8d1",
+     "teks": "Koki",
+     "emoji": "👨‍🍳",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "09a646fc-614d-4f63-a1d6-d88dc904d8d0"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kalau sakit gigi, kita pergi ke…",
+   "teks_tts": null,
+   "emoji": "🦷",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "d6cef465-2be6-4f71-9450-da63a94743d6",
+     "teks": "Dokter gigi",
+     "emoji": "🏥",
+     "gambar": null
+    },
+    {
+     "id": "eb24839e-4c3e-4305-af46-bf9c4603308f",
+     "teks": "Pasar",
+     "emoji": "🏪",
+     "gambar": null
+    },
+    {
+     "id": "17146fe5-132f-4601-8854-d391e7de5268",
+     "teks": "Kebun binatang",
+     "emoji": "🦁",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "d6cef465-2be6-4f71-9450-da63a94743d6"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Tempat membeli sayur dan ikan adalah…",
+   "teks_tts": null,
+   "emoji": "🐟",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "e513c2bd-611b-4d52-8f13-c8e8b388c235",
+     "teks": "Pasar",
+     "emoji": "🏪",
+     "gambar": null
+    },
+    {
+     "id": "b6285e29-0a38-484e-843a-ddec9a707725",
+     "teks": "Rumah sakit",
+     "emoji": "🏥",
+     "gambar": null
+    },
+    {
+     "id": "d662d7f1-52d8-4b22-927a-d613639f3a42",
+     "teks": "Sekolah",
+     "emoji": "🏫",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e513c2bd-611b-4d52-8f13-c8e8b388c235"
+  },
+  {
+   "kategori_id": "3832397f-e98a-4c97-98ec-9de800b21972",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Alat untuk menelepon adalah…",
+   "teks_tts": null,
+   "emoji": "📞",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "54f471b7-4b23-48e1-9518-a932bb54514c",
+     "teks": "Telepon",
+     "emoji": "📱",
+     "gambar": null
+    },
+    {
+     "id": "e09d8bd6-ee6b-4acf-b3a7-97ab71f1a5ed",
+     "teks": "Sendok",
+     "emoji": "🥄",
+     "gambar": null
+    },
+    {
+     "id": "7a39023f-6262-4029-ad41-e9c0a7afee35",
+     "teks": "Bola",
+     "emoji": "⚽",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "54f471b7-4b23-48e1-9518-a932bb54514c"
+  },
+  {
+   "kategori_id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa bahasa Inggrisnya kucing?",
+   "teks_tts": null,
+   "emoji": "🐱",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "4e8c1ac9-6635-4074-acd4-f17e0a187d5b",
+     "teks": "Bird",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "2fb3acb9-12be-445f-bd6e-e9fb293fa3ba",
+     "teks": "Dog",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "75a031dd-4482-487b-b4c4-531db2d933d3",
+     "teks": "Cat",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "75a031dd-4482-487b-b4c4-531db2d933d3"
+  },
+  {
+   "kategori_id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa bahasa Inggrisnya anjing?",
+   "teks_tts": null,
+   "emoji": "🐶",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "959f9046-bc92-442b-ac42-132bcc93336b",
+     "teks": "Dog",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "ff124cb4-9ae7-4104-a62e-b61eb621fca8",
+     "teks": "Fish",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "0fcd10f6-4834-429d-991b-932ed129d103",
+     "teks": "Cat",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "959f9046-bc92-442b-ac42-132bcc93336b"
+  },
+  {
+   "kategori_id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa bahasa Inggrisnya ikan?",
+   "teks_tts": null,
+   "emoji": "🐟",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "d77c7ba4-960d-4708-a8a8-74ac84985861",
+     "teks": "Bird",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "820e286f-6b25-4c36-9350-93534eb919a8",
+     "teks": "Cow",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "35b0dfb1-0ae2-4677-9a17-91169d261d86",
+     "teks": "Fish",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "35b0dfb1-0ae2-4677-9a17-91169d261d86"
+  },
+  {
+   "kategori_id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa bahasa Inggrisnya apel?",
+   "teks_tts": null,
+   "emoji": "🍎",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "56ebb663-3e75-4ce5-a62e-4b3d1d809750",
+     "teks": "Banana",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "c453165a-5e3b-4040-b0de-9db7d03d0e55",
+     "teks": "Orange",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "06f62e81-5c77-47d4-89c1-04fa09cc1bc6",
+     "teks": "Apple",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "06f62e81-5c77-47d4-89c1-04fa09cc1bc6"
+  },
+  {
+   "kategori_id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa bahasa Inggrisnya buku?",
+   "teks_tts": null,
+   "emoji": "📕",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "87073264-6a76-418d-97bb-fc08dfe5a2a4",
+     "teks": "Ball",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "54f37696-d7ed-4116-b448-65387ba8a605",
+     "teks": "Bag",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "07db0b35-9c8a-4e38-a9d5-c8fb94fb72ff",
+     "teks": "Book",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "07db0b35-9c8a-4e38-a9d5-c8fb94fb72ff"
+  },
+  {
+   "kategori_id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Apa bahasa Inggrisnya matahari?",
+   "teks_tts": null,
+   "emoji": "☀️",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "792a78ec-b67e-4e50-9e74-f2ab20d79dff",
+     "teks": "Star",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "4579b6fe-a367-4252-9089-08c48a2cd045",
+     "teks": "Moon",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "57b05954-128f-4532-98be-d294169687a1",
+     "teks": "Sun",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "57b05954-128f-4532-98be-d294169687a1"
+  },
+  {
+   "kategori_id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "\"Red\" artinya warna…",
+   "teks_tts": "Red, artinya warna apa?",
+   "emoji": "🔴",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "d35c6d72-bd1c-457c-8e76-6e8f3f296772",
+     "teks": "Merah",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "9d1f7bee-9ee5-4cdd-9c28-2c95972bc95f",
+     "teks": "Hijau",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "ba660784-b94a-47e9-afd5-3e9a5595793c",
+     "teks": "Biru",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "d35c6d72-bd1c-457c-8e76-6e8f3f296772"
+  },
+  {
+   "kategori_id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "\"Blue\" artinya warna…",
+   "teks_tts": "Blue, artinya warna apa?",
+   "emoji": "🔵",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "982a4e9b-6d24-401e-a2c9-eb8c1e12df20",
+     "teks": "Biru",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "f12accd7-edb4-427e-8804-80d560217a30",
+     "teks": "Kuning",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "5673f821-2e1b-43a7-9ea3-be2e9ec25635",
+     "teks": "Merah",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "982a4e9b-6d24-401e-a2c9-eb8c1e12df20"
+  },
+  {
+   "kategori_id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Angka 1 dalam bahasa Inggris adalah…",
+   "teks_tts": "Angka 1 dalam bahasa Inggris adalah?",
+   "emoji": "1",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "23cc1f32-d079-485f-b242-0704bc6d8294",
+     "teks": "Three",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "ceb437c4-dc19-4a49-94cd-acc65b4583fe",
+     "teks": "One",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "ca027f34-0808-4b9b-ab67-e7349cd633af",
+     "teks": "Two",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "ceb437c4-dc19-4a49-94cd-acc65b4583fe"
+  },
+  {
+   "kategori_id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Angka 2 dalam bahasa Inggris adalah…",
+   "teks_tts": "Angka 2 dalam bahasa Inggris adalah?",
+   "emoji": "2",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "fe751c80-3e1e-4c3b-9e83-b5e6bb53e695",
+     "teks": "Three",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "4645cb67-bd9e-42a8-9aea-91f391f883d2",
+     "teks": "One",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "12f22831-8c78-4731-8a07-f66328529d87",
+     "teks": "Two",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "12f22831-8c78-4731-8a07-f66328529d87"
+  },
+  {
+   "kategori_id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Angka 3 dalam bahasa Inggris adalah…",
+   "teks_tts": "Angka 3 dalam bahasa Inggris adalah?",
+   "emoji": "3",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "e054ac8a-0b57-4546-abb5-71c866996469",
+     "teks": "Three",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "528b52dc-29bf-4cba-a992-cf5c357fdb9a",
+     "teks": "One",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "53d3a969-4edc-4e4b-90d7-fe8d4419ff87",
+     "teks": "Two",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "e054ac8a-0b57-4546-abb5-71c866996469"
+  },
+  {
+   "kategori_id": "b779326c-2511-4f12-8ce7-b758441a5a78",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "\"Good morning\" artinya…",
+   "teks_tts": "Good morning artinya apa?",
+   "emoji": "🗣️",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "9ffea1f7-7a24-4644-82f0-d51f31e40c9f",
+     "teks": "Selamat pagi",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "e70b883e-6ace-43bd-96ef-cbfef9294cc8",
+     "teks": "Selamat malam",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "db4dc68c-9b11-4b41-a3d9-37e2f88db5e4",
+     "teks": "Terima kasih",
+     "emoji": "",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "9ffea1f7-7a24-4644-82f0-d51f31e40c9f"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang BERBEDA?",
+   "teks_tts": "Mana yang berbeda dari yang lain?",
+   "emoji": "🔍",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "d146d3f8-8545-412e-b548-33fb94707baa",
+     "teks": "Apel",
+     "emoji": "🍎",
+     "gambar": null
+    },
+    {
+     "id": "1ab5db2f-4e5e-49e1-88c1-27474bf98c60",
+     "teks": "Pisang",
+     "emoji": "🍌",
+     "gambar": null
+    },
+    {
+     "id": "b7a54f9f-8ea4-49d1-ab13-c1ccaf15e9eb",
+     "teks": "Mobil",
+     "emoji": "🚗",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "b7a54f9f-8ea4-49d1-ab13-c1ccaf15e9eb"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang BERBEDA?",
+   "teks_tts": "Mana yang berbeda dari yang lain?",
+   "emoji": "🔍",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "83552925-1898-4d68-86cd-8b7442e6420f",
+     "teks": "Kucing",
+     "emoji": "🐱",
+     "gambar": null
+    },
+    {
+     "id": "22dbf1b5-1a3c-4e49-bd61-a4dec937078e",
+     "teks": "Anjing",
+     "emoji": "🐶",
+     "gambar": null
+    },
+    {
+     "id": "449baff2-65c2-4e8a-8dc1-346fba69f4d8",
+     "teks": "Bola",
+     "emoji": "⚽",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "449baff2-65c2-4e8a-8dc1-346fba69f4d8"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang BERBEDA?",
+   "teks_tts": "Tiga hidup di air, satu tidak. Mana yang berbeda?",
+   "emoji": "🔍",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "a1181ab5-7365-4e8e-86e1-56b01c0847ce",
+     "teks": "Ikan",
+     "emoji": "🐟",
+     "gambar": null
+    },
+    {
+     "id": "3f3e6a57-67e1-46f7-a678-a8ec94cbec29",
+     "teks": "Gurita",
+     "emoji": "🐙",
+     "gambar": null
+    },
+    {
+     "id": "0d462218-d741-4039-bb10-b64508090289",
+     "teks": "Burung",
+     "emoji": "🐦",
+     "gambar": null
+    },
+    {
+     "id": "7a731748-4e13-419f-9064-3e948e4604ff",
+     "teks": "Udang",
+     "emoji": "🦐",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "0d462218-d741-4039-bb10-b64508090289"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana yang BERBEDA?",
+   "teks_tts": "Mana yang berbeda dari yang lain?",
+   "emoji": "🔍",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "69f34c55-c906-426b-83a5-3739140752dc",
+     "teks": "Bus",
+     "emoji": "🚌",
+     "gambar": null
+    },
+    {
+     "id": "e4c4dc12-f4c4-4957-845c-f4a4cbbf9db7",
+     "teks": "Mobil",
+     "emoji": "🚗",
+     "gambar": null
+    },
+    {
+     "id": "731863c4-7bf4-464a-a218-5d894dc33970",
+     "teks": "Taksi",
+     "emoji": "🚕",
+     "gambar": null
+    },
+    {
+     "id": "510563a6-3bab-408e-8cdd-44fca3a6d0e1",
+     "teks": "Pesawat",
+     "emoji": "✈️",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "510563a6-3bab-408e-8cdd-44fca3a6d0e1"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kaus kaki pasangannya dengan…",
+   "teks_tts": null,
+   "emoji": "🧦",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "04c30cfa-a6fd-4c4e-b68b-6358b46b1c43",
+     "teks": "Sepatu",
+     "emoji": "👟",
+     "gambar": null
+    },
+    {
+     "id": "6b315a0a-e589-402e-974e-6b2f7839cd89",
+     "teks": "Topi",
+     "emoji": "🧢",
+     "gambar": null
+    },
+    {
+     "id": "e6c40d3b-3158-4cdb-9e13-1d46a042791d",
+     "teks": "Sendok",
+     "emoji": "🥄",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "04c30cfa-a6fd-4c4e-b68b-6358b46b1c43"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Sikat gigi pasangannya dengan…",
+   "teks_tts": null,
+   "emoji": "🦷",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "cc0d9dcc-f31e-4982-90b4-b238aeadf488",
+     "teks": "Pasta gigi",
+     "emoji": "🧴",
+     "gambar": null
+    },
+    {
+     "id": "b3e13559-6c14-4c7b-a194-6842830142a1",
+     "teks": "Bola",
+     "emoji": "⚽",
+     "gambar": null
+    },
+    {
+     "id": "143b0bfd-6fec-422d-8ac7-fe733f2bf254",
+     "teks": "Payung",
+     "emoji": "☂️",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "cc0d9dcc-f31e-4982-90b4-b238aeadf488"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kunci pasangannya dengan…",
+   "teks_tts": null,
+   "emoji": "🔑",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "5ff716f9-d92d-4d9f-a91e-825538715a86",
+     "teks": "Gembok / pintu",
+     "emoji": "🔒",
+     "gambar": null
+    },
+    {
+     "id": "ca6d5c63-5eef-4f06-a1c6-d4c9ce0ab88b",
+     "teks": "Bantal",
+     "emoji": "🛏️",
+     "gambar": null
+    },
+    {
+     "id": "f0e31f9e-509a-486e-9d76-a5e5973682e3",
+     "teks": "Apel",
+     "emoji": "🍎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "5ff716f9-d92d-4d9f-a91e-825538715a86"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kalau gelas jatuh ke lantai, gelas bisa…",
+   "teks_tts": null,
+   "emoji": "🥛",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "adb83158-1986-4462-9a4e-4d408fb409c1",
+     "teks": "Pecah",
+     "emoji": "💥",
+     "gambar": null
+    },
+    {
+     "id": "03f65541-c3be-4ab4-9cdb-3f9297e5e470",
+     "teks": "Terbang",
+     "emoji": "🕊️",
+     "gambar": null
+    },
+    {
+     "id": "25602843-136d-4c85-80bd-b31df6c05d40",
+     "teks": "Bernyanyi",
+     "emoji": "🎵",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "adb83158-1986-4462-9a4e-4d408fb409c1"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Tanaman tidak disiram berhari-hari akan…",
+   "teks_tts": null,
+   "emoji": "🌱",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "283659e6-3a24-4950-9a9e-3b46a32d8049",
+     "teks": "Layu",
+     "emoji": "🥀",
+     "gambar": null
+    },
+    {
+     "id": "faa6562a-6d20-4760-9c29-f7783ab77c61",
+     "teks": "Berbunga banyak",
+     "emoji": "🌸",
+     "gambar": null
+    },
+    {
+     "id": "20d16c80-3847-4f45-918c-66445d604bfa",
+     "teks": "Berlari",
+     "emoji": "🏃",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "283659e6-3a24-4950-9a9e-3b46a32d8049"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Urutan yang benar: biji ditanam, lalu tumbuh…",
+   "teks_tts": "Biji ditanam, lalu tumbuh menjadi apa?",
+   "emoji": "🌰",
+   "jumlah": null,
+   "kesulitan": "sulit",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "d772f4b0-f0c7-46f7-b014-a7710d216dba",
+     "teks": "Tunas",
+     "emoji": "🌱",
+     "gambar": null
+    },
+    {
+     "id": "0dd6e963-ecd1-4d95-81e4-2601e53a56ee",
+     "teks": "Kue",
+     "emoji": "🎂",
+     "gambar": null
+    },
+    {
+     "id": "472e24ff-32ce-4e73-9c60-cef3da5de477",
+     "teks": "Batu",
+     "emoji": "🧱",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "d772f4b0-f0c7-46f7-b014-a7710d216dba"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Pagi hari kita sarapan, malam hari kita…",
+   "teks_tts": null,
+   "emoji": "🌙",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "b49eda3e-303b-4e09-86a6-a2a961ded22d",
+     "teks": "Tidur",
+     "emoji": "😴",
+     "gambar": null
+    },
+    {
+     "id": "48e29196-f40a-462b-9890-22e6d4f5a510",
+     "teks": "Berangkat sekolah",
+     "emoji": "🏫",
+     "gambar": null
+    },
+    {
+     "id": "c859a521-46e1-457b-85d0-cd7f950ad3e3",
+     "teks": "Sarapan lagi",
+     "emoji": "🍳",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "b49eda3e-303b-4e09-86a6-a2a961ded22d"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana benda untuk MENULIS?",
+   "teks_tts": "Mana benda untuk menulis?",
+   "emoji": "📝",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "b4c8e989-98ae-48ea-8701-b957f534c930",
+     "teks": "Pensil",
+     "emoji": "✏️",
+     "gambar": null
+    },
+    {
+     "id": "a5f883bb-d3d9-477c-904d-fb6ed8973f7c",
+     "teks": "Gunting",
+     "emoji": "✂️",
+     "gambar": null
+    },
+    {
+     "id": "36607eb9-478b-4bc5-9e47-5cc9caee9078",
+     "teks": "Sendok",
+     "emoji": "🥄",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "b4c8e989-98ae-48ea-8701-b957f534c930"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Mana benda untuk MEMOTONG kertas?",
+   "teks_tts": "Mana benda untuk memotong kertas?",
+   "emoji": "📄",
+   "jumlah": null,
+   "kesulitan": "mudah",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "aa1d6e87-a844-44c9-a10b-7f9ddc990f13",
+     "teks": "Gunting",
+     "emoji": "✂️",
+     "gambar": null
+    },
+    {
+     "id": "610948c0-f202-4313-a594-c8a0e0a03bf0",
+     "teks": "Penghapus",
+     "emoji": "",
+     "gambar": null
+    },
+    {
+     "id": "8bb2c2ea-28e6-455a-85c8-2a9f3cae84fb",
+     "teks": "Pensil",
+     "emoji": "✏️",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "aa1d6e87-a844-44c9-a10b-7f9ddc990f13"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "pilihan_ganda",
+   "pertanyaan": "Kalau udara dingin, kita memakai…",
+   "teks_tts": null,
+   "emoji": "🥶",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "44ac7ba1-0be7-403e-9603-611c7204466d",
+     "teks": "Jaket",
+     "emoji": "🧥",
+     "gambar": null
+    },
+    {
+     "id": "189ac5b8-2dc4-48c5-b91e-468926ce72d5",
+     "teks": "Baju renang",
+     "emoji": "👙",
+     "gambar": null
+    },
+    {
+     "id": "646a2c26-8b0b-44d8-8d4b-56f91638fd71",
+     "teks": "Kacamata renang",
+     "emoji": "🥽",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "44ac7ba1-0be7-403e-9603-611c7204466d"
+  },
+  {
+   "kategori_id": "f4a059dc-f8bf-43df-8eba-be2dfe32783f",
+   "tipe": "benar_salah",
+   "pertanyaan": "Kalau lampu dimatikan, ruangan menjadi gelap.",
+   "teks_tts": null,
+   "emoji": "💡",
+   "jumlah": null,
+   "kesulitan": "sedang",
+   "gambar": null,
+   "audio": null,
+   "pilihan": [
+    {
+     "id": "benar",
+     "teks": "Benar",
+     "emoji": "👍",
+     "gambar": null
+    },
+    {
+     "id": "salah",
+     "teks": "Salah",
+     "emoji": "👎",
+     "gambar": null
+    }
+   ],
+   "jawaban_benar": "benar"
+  }
+ ]
+}

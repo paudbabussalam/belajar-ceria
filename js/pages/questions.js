@@ -36,7 +36,7 @@ export async function render(el, _p, query) {
       (!state.tipe || s.tipe === state.tipe) && (!state.kes || s.kesulitan === state.kes));
     counter.textContent = `${shown.length} dari ${soal.length} soal`;
     if (!soal.length) {
-      listEl.replaceChildren(h('div', { class: 'card empty' }, h('div', { class: 'big' }, '📚'), h('p', 'Bank soal masih kosong. Buat soal pertama, atau isi data contoh dari Beranda.')));
+      listEl.replaceChildren(h('div', { class: 'card empty' }, h('div', { class: 'big' }, '📚'), h('p', 'Bank soal masih kosong. Tekan "📦 Bank Soal Siap Pakai" untuk menambahkan 242 soal PAUD sekaligus, atau buat soal sendiri.')));
       return;
     }
     const cards = [];
@@ -80,6 +80,7 @@ export async function render(el, _p, query) {
     h('div', { class: 'page-head' },
       h('h1', '📚 Bank Soal'),
       h('div', { class: 'row' },
+        h('button', { class: 'btn btn-warn', id: 'btn-ready-bank', onclick: async () => { if (await addReadyBank()) refresh(); } }, '📦 Bank Soal Siap Pakai'),
         h('button', { class: 'btn', onclick: async () => { await categoryManager(); refresh(); } }, '🏷️ Kategori'),
         h('button', { class: 'btn', onclick: () => exportJSON(soal, cats) }, '⬇️ Ekspor'),
         h('button', { class: 'btn', onclick: async () => { if (await importJSON()) refresh(); } }, '⬆️ Impor'),
@@ -343,7 +344,7 @@ async function exportJSON(soal, cats) {
 }
 
 /** Impor bank soal JSON (dari guru lain). Kategori dengan nama sama digabung. */
-export async function importJSON(fileOverride) {
+export async function importJSON(fileOverride, opts = {}) {
   const f = fileOverride || await pickFile('.json,application/json');
   if (!f) return false;
   let data;
@@ -362,6 +363,7 @@ export async function importJSON(fileOverride) {
     return [null, v];
   };
   let n = 0, skip = 0;
+  const saved = [];
   for (const s of data.soal) {
     // ID pilihan dibuat baru agar tidak bentrok
     const idMap = {};
@@ -379,8 +381,53 @@ export async function importJSON(fileOverride) {
       _gambar_local: gl, gambar_url: gu, _audio_local: al, audio_url: au, pilihan, jawaban_benar: idMap[s.jawaban_benar] || null,
     };
     if (validateQuestion(q)) { skip++; continue; }
-    await save('questions', q); n++;
+    saved.push(await save('questions', q)); n++;
   }
-  toast(`${n} soal diimpor${skip ? `, ${skip} dilewati karena tidak lengkap` : ''}`, n ? 'success' : 'warn');
-  return n > 0;
+  if (!opts.quiet) toast(`${n} soal diimpor${skip ? `, ${skip} dilewati karena tidak lengkap` : ''}`, n ? 'success' : 'warn');
+  return n > 0 ? saved : false;
+}
+
+// ======================= BANK SOAL SIAP PAKAI =======================
+const READY_BANK = { url: 'assets/bank-soal-paud.json', key: 'bankPaud:v1' };
+const LEVEL_ORDER = { mudah: 0, sedang: 1, sulit: 2 };
+
+/** Tambahkan bank soal PAUD bawaan + buat satu paket per aspek perkembangan. */
+export async function addReadyBank() {
+  let data;
+  try { data = await (await fetch(READY_BANK.url)).json(); }
+  catch { toast('Bank soal siap pakai belum tersimpan di perangkat ini. Sambungkan internet lalu coba lagi.', 'error', 5000); return false; }
+  const per = {};
+  for (const s of data.soal) per[s.kategori_id] = (per[s.kategori_id] || 0) + 1;
+  const already = await (await import('../db.js')).meta.get(READY_BANK.key, null);
+  const body = h('div',
+    h('p', `Berisi ${data.soal.length} soal untuk anak usia 4–6 tahun, disusun per aspek perkembangan (Kurikulum Merdeka PAUD), dengan tingkat mudah, sedang, dan sulit:`),
+    h('div', { class: 'chips', style: { margin: '8px 0 12px' } }, data.kategori.map(c => h('span', { class: 'badge' }, `${c.ikon} ${c.nama} (${per[c.id] || 0})`))),
+    h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: true, id: 'mk-sets' }), 'Buat juga 1 paket soal untuk setiap aspek (siap dimainkan)'),
+    already ? h('p', { style: { color: 'var(--orange)', fontWeight: 700 } }, `⚠️ Bank soal ini sudah pernah ditambahkan pada ${new Date(already).toLocaleDateString('id-ID')}. Jika ditambahkan lagi, soalnya akan menjadi dobel.`) : null);
+  const ok = await modal('📦 Bank Soal Siap Pakai', body, [
+    { label: 'Batal', value: false }, { label: already ? 'Tetap tambahkan' : 'Tambahkan', class: 'btn-primary', value: true }], { wide: true });
+  if (!ok) return false;
+  const makeSets = body.querySelector('#mk-sets').checked;
+  toast('Menambahkan soal…', 'info', 2000);
+  const file = new Blob([JSON.stringify(data)], { type: 'application/json' });
+  const saved = await importJSON(file, { quiet: true });
+  if (!saved) return false;
+  let paket = 0;
+  if (makeSets) {
+    const cats = await list('categories');
+    const byCat = {};
+    for (const q of saved) (byCat[q.category_id] = byCat[q.category_id] || []).push(q);
+    for (const c of data.kategori) {
+      const local = cats.find(x => x.nama.toLowerCase() === c.nama.toLowerCase());
+      const qs = (local && byCat[local.id]) || [];
+      if (!qs.length) continue;
+      qs.sort((a, b) => LEVEL_ORDER[a.kesulitan] - LEVEL_ORDER[b.kesulitan]);
+      const set = await save('question_sets', { nama: `${c.ikon} ${c.nama}`, deskripsi: `${c.aspek} · ${qs.length} soal (mudah → sulit)`, class_ids: [] });
+      for (const [i, q] of qs.entries()) await save('question_set_items', { set_id: set.id, question_id: q.id, urutan: i });
+      paket++;
+    }
+  }
+  await (await import('../db.js')).meta.set(READY_BANK.key, new Date().toISOString());
+  toast(`✓ ${saved.length} soal ditambahkan${paket ? ` + ${paket} paket soal` : ''}`, 'success', 4000);
+  return true;
 }

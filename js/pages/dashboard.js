@@ -4,6 +4,7 @@ import { list } from '../store.js';
 import { auth } from '../auth.js';
 import { mascotSVG } from '../mascot.js';
 import { seedDemo } from '../seed.js';
+import { addReadyBank } from './questions.js';
 
 export async function render(el) {
   const [kelas, murid, soal, paket, sesi, jawaban] = await Promise.all([
@@ -33,7 +34,8 @@ export async function render(el) {
             toast(`Data contoh dibuat: ${r.kelas} kelas, ${r.murid} murid, ${r.soal} soal`, 'success');
             el.replaceChildren(); render(el);
           }
-        }, 'Isi Data Contoh'))) : null,
+        }, 'Isi Data Contoh'),
+        h('button', { class: 'btn btn-warn', onclick: async () => { if (await addReadyBank()) { el.replaceChildren(); render(el); } } }, '📦 Bank Soal Siap Pakai (242 soal)'))) : null,
     h('div', { class: 'grid grid-sm', style: { marginBottom: '18px' } },
       stat(kelas.length, 'Kelas', '#/kelas'), stat(murid.length, 'Murid', '#/kelas'),
       stat(soal.length, 'Soal', '#/soal'), stat(paket.length, 'Paket Soal', '#/paket'),

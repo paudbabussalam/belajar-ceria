@@ -11,6 +11,7 @@ const SHELL = [
   'js/pages/classes.js', 'js/pages/dashboard.js', 'js/pages/login.js', 'js/pages/play.js', 'js/pages/questions.js',
   'js/pages/reports.js', 'js/pages/sets.js', 'js/pages/settings.js', 'js/pages/students.js',
   'assets/fonts/ComicRelief-Regular.ttf', 'assets/fonts/ComicRelief-Bold.ttf',
+  'assets/bank-soal-paud.json',
   'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/icon-maskable-512.png',
 ];
 

@@ -28,7 +28,11 @@ export async function render(el, _params, query) {
 
   // ---------- kerangka layar ----------
   const root = h('div', { class: 'play', id: 'play-root' });
-  for (let i = 0; i < 4; i++) root.append(h('div', { class: 'cloud', style: { width: (90 + i * 30) + 'px', height: (30 + i * 8) + 'px', top: (6 + i * 9) + '%', animationDuration: (60 + i * 25) + 's', animationDelay: (-i * 17) + 's' } }));
+  // awan diletakkan di lapisan langit sendiri yang terpotong, supaya awan yang bergerak keluar
+  // layar tidak membuat area permainan bisa tergeser ke samping
+  const sky = h('div', { class: 'sky', 'aria-hidden': 'true' });
+  root.append(sky);
+  for (let i = 0; i < 4; i++) sky.append(h('div', { class: 'cloud', style: { width: (90 + i * 30) + 'px', height: (30 + i * 8) + 'px', top: (6 + i * 9) + '%', animationDuration: (60 + i * 25) + 's', animationDelay: (-i * 17) + 's' } }));
   const titleEl = h('span', { class: 'title' }, 'Ceria Belajar');
   const progressEl = h('span', { class: 'progress-stars', style: { display: 'none' } });
   const muteBtn = h('button', { class: 'play-btn-round', 'aria-label': 'Suara', title: 'Bisukan / nyalakan suara (M)' }, '🔊');
@@ -127,6 +131,7 @@ export async function render(el, _params, query) {
   let currentStage = stage;
   function useStage() {
     if (currentStage !== stage) { currentStage.replaceWith(stage); currentStage = stage; }
+    root.scrollLeft = 0; root.scrollTop = 0;
     stage.replaceChildren();
     mascotEl.style.display = '';
     return stage;
