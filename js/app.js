@@ -141,12 +141,23 @@ async function boot() {
 
 function registerSW() {
   if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
+  // Saat versi baru aplikasi aktif, muat ulang sekali agar guru langsung memakai versi terbaru
+  // (tidak dilakukan saat anak sedang bermain, supaya permainan tidak terputus).
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloading) return;
+    if (onFullscreenPage) { toast('Versi baru siap. Akan dipakai setelah permainan selesai & aplikasi dibuka ulang.', 'info', 5000); return; }
+    reloading = true;
+    location.reload();
+  });
   navigator.serviceWorker.register('./sw.js').then(reg => {
+    reg.update().catch(() => { }); // selalu cek versi baru saat aplikasi dibuka
     reg.addEventListener('updatefound', () => {
       const nw = reg.installing;
       nw && nw.addEventListener('statechange', () => {
         if (nw.state === 'installed' && navigator.serviceWorker.controller) {
-          toast('Versi baru tersedia. Tutup & buka lagi aplikasi untuk memperbarui.', 'info', 6000);
+          toast('Memperbarui aplikasi…', 'info', 3000);
         }
       });
     });
