@@ -1,5 +1,5 @@
 // Pengaturan: akun, koneksi Supabase, PIN, suara, data & cadangan, pasang aplikasi.
-import { h, toast, modal, confirmDialog, download, pickFile, readText, blobToDataURL, dataURLToBlob, formatTanggal, localDate } from '../util.js';
+import { h, toast, modal, confirmDialog, download, pickFile, readText, blobToDataURL, dataURLToBlob, formatTanggal, localDate, uuid } from '../util.js';
 import { auth } from '../auth.js';
 import * as sb from '../supabase.js';
 import { idb, TABLES, wipeAll } from '../db.js';
@@ -130,15 +130,44 @@ export async function render(el) {
 }
 
 // ---------- Cadangan ----------
+// File cadangan berisi SEMUA data + gambar/suara soal sebagai data tertanam (bukan tautan),
+// sehingga bisa dipulihkan ke proyek Supabase lain walaupun proyek lama sudah dihapus.
 async function exportBackup() {
-  const out = { app: 'ceria-belajar', versi: 1, dibuat: new Date().toISOString(), teacher_id: getTeacherId(), tables: {}, media: [] };
-  for (const t of TABLES) out.tables[t] = await idb.all(t);
+  toast('Menyiapkan cadangan… (gambar & suara ikut dikemas)', 'info', 4000);
+  const out = { app: 'ceria-belajar', versi: 2, dibuat: new Date().toISOString(), teacher_id: getTeacherId(), tables: {}, media: [] };
+  const withBlob = new Set();
   for (const m of await idb.all('media')) {
-    if (m.id === 'custom-music') continue;
-    out.media.push({ id: m.id, type: m.type, remote_url: m.remote_url, data: m.blob ? await blobToDataURL(m.blob) : null });
+    if (m.id === 'custom-music' || !m.blob) continue;
+    out.media.push({ id: m.id, type: m.type, data: await blobToDataURL(m.blob) });
+    withBlob.add(m.id);
+  }
+  // gambar/suara yang hanya ada di server (diunggah dari perangkat lain) diunduh lalu ditanam
+  const fromUrl = new Map(); let gagal = 0;
+  const embed = async url => {
+    if (fromUrl.has(url)) return fromUrl.get(url);
+    try {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(res.status);
+      const blob = await res.blob();
+      const id = uuid();
+      out.media.push({ id, type: blob.type, data: await blobToDataURL(blob) });
+      withBlob.add(id); fromUrl.set(url, id); return id;
+    } catch { gagal++; fromUrl.set(url, null); return null; }
+  };
+  const fix = async (obj, localKey, urlKey) => {
+    if (obj[urlKey] && !withBlob.has(obj[localKey])) { const id = await embed(obj[urlKey]); if (id) obj[localKey] = id; }
+  };
+  for (const t of TABLES) {
+    const rows = await idb.all(t);
+    if (t === 'questions') for (const q of rows) {
+      await fix(q, '_gambar_local', 'gambar_url'); await fix(q, '_audio_local', 'audio_url');
+      for (const c of q.pilihan || []) await fix(c, '_gambar_local', 'gambar_url');
+    }
+    out.tables[t] = rows;
   }
   download(`cadangan-ceria-belajar-${localDate()}.json`, JSON.stringify(out), 'application/json');
-  toast('Cadangan diunduh', 'success');
+  if (gagal) toast(`Cadangan diunduh, tetapi ${gagal} gambar/suara gagal diambil (sambungkan internet lalu ulangi).`, 'warn', 6000);
+  else toast('Cadangan diunduh ✓ (lengkap dengan gambar & suara)', 'success');
 }
 
 async function importBackup() {
@@ -148,19 +177,29 @@ async function importBackup() {
   try { data = JSON.parse(await readText(f)); } catch { toast('File tidak valid', 'error'); return false; }
   if (data.app !== 'ceria-belajar' || !data.tables) { toast('Ini bukan file cadangan Ceria Belajar', 'error'); return false; }
   if (!await confirmDialog(`Pulihkan cadangan tanggal ${formatTanggal(data.dibuat)}? Data dengan ID sama akan ditimpa, data lain tetap ada.`, 'Pulihkan', false)) return false;
-  const me = getTeacherId();
+  // media dipulihkan sebagai file lokal; tautan server lama dibuang supaya diunggah ulang
+  // ke Storage proyek yang sedang tersambung (proyek lama bisa saja sudah dihapus)
+  const restored = new Set();
+  for (const m of data.media || []) {
+    if (!m.data) continue;
+    await idb.put('media', { id: m.id, type: m.type, remote_url: null, blob: await dataURLToBlob(m.data) });
+    restored.add(m.id);
+  }
+  const relink = (obj, localKey, urlKey) => { if (obj[localKey] && restored.has(obj[localKey])) obj[urlKey] = null; };
+  const me = getTeacherId(), at = new Date().toISOString();
   let n = 0;
   for (const t of TABLES) {
-    const rows = (data.tables[t] || []).map(r => ({ ...r, teacher_id: me, updated_at: new Date().toISOString() }));
+    const rows = (data.tables[t] || []).map(r => ({ ...r, teacher_id: me, updated_at: at }));
+    if (t === 'questions') for (const q of rows) {
+      relink(q, '_gambar_local', 'gambar_url'); relink(q, '_audio_local', 'audio_url');
+      for (const c of q.pilihan || []) relink(c, '_gambar_local', 'gambar_url');
+    }
     await idb.putMany(t, rows);
-    for (const r of rows) await idb.put('queue', { key: `${t}:${r.id}`, table: t, id: r.id, at: new Date().toISOString() });
+    await idb.putMany('queue', rows.map(r => ({ key: `${t}:${r.id}`, table: t, id: r.id, at })));
     n += rows.length;
   }
-  for (const m of data.media || []) {
-    await idb.put('media', { id: m.id, type: m.type, remote_url: m.remote_url, blob: m.data ? await dataURLToBlob(m.data) : null });
-  }
   emit('queue'); emit('change', {});
-  toast(`${n} data dipulihkan`, 'success');
+  toast(`${n} data dipulihkan${restored.size ? `, ${restored.size} gambar/suara` : ''}`, 'success');
   sync.syncNow();
   return true;
 }

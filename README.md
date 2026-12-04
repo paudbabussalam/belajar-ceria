@@ -136,6 +136,14 @@ Cukup commit ke `main`. Workflow otomatis memberi versi cache baru, dan pengguna
 
 ---
 
+## 🔁 Pindah ke Proyek Supabase Baru
+
+1. Di proyek baru, jalankan `supabase/migrations/001_init.sql` di **SQL Editor**, lalu atur **Site URL** (Langkah 2).
+2. Di aplikasi yang **masih tersambung ke proyek lama**, setiap guru membuka **Pengaturan → ⬇️ Unduh cadangan**. File cadangan sudah memuat gambar & suara soal, jadi tetap aman walau proyek lama nanti dihapus.
+3. Ganti kunci ke proyek baru (Secrets `SUPABASE_URL` & `SUPABASE_KEY` lalu deploy ulang, atau **Pengaturan → Ubah koneksi**).
+4. Setiap guru **Daftar Guru Baru** di proyek baru (akun login tidak ikut pindah), **Masuk**, lalu **Pengaturan → ⬆️ Pulihkan dari cadangan**. Data, gambar, dan suara otomatis diunggah ke proyek baru.
+5. Cek di **Table Editor** proyek baru. Setelah semua guru selesai, proyek lama boleh dihapus.
+
 ## 🔐 Data & Privasi
 
 - Setiap guru hanya bisa membaca/mengubah datanya sendiri (Row Level Security di semua tabel).
