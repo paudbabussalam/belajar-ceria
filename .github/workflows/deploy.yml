@@ -1,0 +1,59 @@
+# Deploy otomatis ke GitHub Pages setiap ada push ke branch main.
+# Siapkan dulu: Settings → Pages → Source: "GitHub Actions"
+# Opsional: Settings → Secrets and variables → Actions → tambahkan
+#   SUPABASE_URL  (contoh: https://abcd1234.supabase.co)
+#   SUPABASE_KEY  (Publishable key: sb_publishable_...)
+name: Deploy ke GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Ambil kode
+        uses: actions/checkout@v4
+
+      - name: Tulis config.js dari Secrets (jika diisi)
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: |
+          if [ -n "$SUPABASE_URL" ] && [ -n "$SUPABASE_KEY" ]; then
+            case "$SUPABASE_KEY" in sb_secret_*) echo "::error::SUPABASE_KEY berisi SECRET key. Gunakan Publishable key!"; exit 1;; esac
+            node -e 'const fs=require("fs");const c={SUPABASE_URL:process.env.SUPABASE_URL.trim().replace(/\/+$/,""),SUPABASE_KEY:process.env.SUPABASE_KEY.trim()};fs.writeFileSync("config.js","// Dibuat otomatis saat deploy\nwindow.CERIA_CONFIG = "+JSON.stringify(c,null,2)+";\n")'
+            echo "config.js diisi dari Secrets"
+          else
+            echo "Secrets kosong: config.js dipakai apa adanya (guru bisa mengisi koneksi di menu Pengaturan)"
+          fi
+
+      - name: Beri versi unik pada cache offline
+        run: sed -i "s/const VERSION = '\(v[^']*\)';/const VERSION = '\1-${GITHUB_SHA::7}';/" sw.js && grep "const VERSION" sw.js
+
+      - name: Siapkan folder situs
+        run: |
+          mkdir -p _site
+          cp -r index.html config.js sw.js manifest.webmanifest css js assets _site/
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
