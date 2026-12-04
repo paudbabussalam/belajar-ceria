@@ -59,7 +59,10 @@ export function render(el) {
         h('button', { class: 'btn btn-primary btn-block', onclick: () => configDialog().then(ok => ok && draw()) }, 'Atur Koneksi Supabase')),
       h('div', { class: 'divider' }, 'atau'),
       h('button', { class: 'btn btn-block', onclick: () => auth.useLocalMode() }, '📴 Pakai tanpa akun (data hanya di perangkat ini)'),
-      configured ? h('p', { style: { marginTop: '14px' } }, h('a', { href: '#', onclick: e => { e.preventDefault(); configDialog().then(ok => ok && draw()); } }, 'Ubah koneksi Supabase')) : null,
+      // Tautan hanya muncul jika koneksi diatur manual di perangkat ini. Jika koneksi dipasang
+      // dari pusat (config.js / GitHub Secrets), tautan disembunyikan; admin tetap bisa
+      // mengubahnya lewat menu Pengaturan di dalam aplikasi.
+      configured && sb.getConfig().fromSettings ? h('p', { style: { marginTop: '14px' } }, h('a', { href: '#', onclick: e => { e.preventDefault(); configDialog().then(ok => ok && draw()); } }, 'Ubah koneksi Supabase')) : null,
     ].flat(Infinity).filter(Boolean));
     setTimeout(() => { // fokus otomatis hanya jika pengguna belum mengetik di kolom lain
       const a = document.activeElement;
