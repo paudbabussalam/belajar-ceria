@@ -122,6 +122,7 @@ export async function render(el, _params, query) {
             onclick: () => { absent.has(m.id) ? absent.delete(m.id) : absent.add(m.id); saveAbsent(); redraw(); }
           }, h('span', { class: 'ava' }, m.avatar || '🙂'), m.nama_panggilan || m.nama_lengkap)))
             : h('p', { class: 'subtle' }, 'Kelas ini belum punya murid aktif. ', h('a', { href: '#/kelas/' + cfg.classId }, 'Tambah murid'))) : null,
+        soundCheck(),
         msg,
         h('button', { class: 'go-btn green', id: 'btn-start', style: { width: '100%' }, onclick: () => startGame(murid, msg) }, '▶ Mulai!'),
       ]);
@@ -129,6 +130,23 @@ export async function render(el, _params, query) {
     wrap.scrollTop = prevScroll;
   }
   let currentStage = stage;
+
+  /** Baris "Tes suara" di layar persiapan: cek suara sebelum anak bermain. */
+  function soundCheck() {
+    const status = h('span', { class: 'subtle', id: 'sound-status' });
+    const show = d => {
+      if (d.muted) status.replaceChildren(h('b', { style: { color: 'var(--red)' } }, '🔇 Suara sedang DIBISUKAN. '), h('button', { class: 'btn btn-sm', id: 'btn-unmute', onclick: async () => { settings = await setSettings({ muted: false }); audio.setMuted(false); refreshMute(); show(await audio.test()); } }, 'Nyalakan suara'));
+      else if (!d.volSfx) status.replaceChildren(h('b', { style: { color: 'var(--red)' } }, 'Volume efek suara 0%. Atur di Panel Guru ⚙️ atau Pengaturan.'));
+      else if (d.running) status.replaceChildren('✅ Suara aktif. Tidak terdengar? Naikkan volume perangkat / speaker, matikan mode senyap.');
+      else if (d.fallback || !d.webAudio) status.replaceChildren('✅ Suara memakai mode cadangan. Tidak terdengar? Naikkan volume perangkat.');
+      else status.replaceChildren('⚠️ Browser menahan suara. Ketuk "Tes suara" sekali lagi.');
+    };
+    const d0 = audio.diagnose();
+    if (d0.muted) show(d0);
+    return h('div', { class: 'row', style: { background: '#F3EEFF', borderRadius: '14px', padding: '8px 12px' } },
+      h('button', { class: 'btn btn-sm', id: 'btn-sound-test', type: 'button', onclick: async () => show(await audio.test()) }, '🔊 Tes suara'),
+      status);
+  }
   function useStage() {
     if (currentStage !== stage) { currentStage.replaceWith(stage); currentStage = stage; }
     root.scrollLeft = 0; root.scrollTop = 0;

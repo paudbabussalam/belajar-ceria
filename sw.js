@@ -1,6 +1,6 @@
 // Service Worker: membuat aplikasi tetap terbuka & berjalan tanpa internet.
 // Naikkan VERSION setiap kali merilis perubahan agar cache diperbarui.
-const VERSION = 'v1.1.0';
+const VERSION = 'v1.1.1';
 const SHELL_CACHE = 'ceria-shell-' + VERSION;
 const MEDIA_CACHE = 'ceria-media-v1';
 

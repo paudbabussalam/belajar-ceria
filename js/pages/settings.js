@@ -72,6 +72,12 @@ export async function render(el) {
       auth.hasPin() ? h('button', { class: 'btn', onclick: async () => { await auth.setPin(''); toast('PIN dihapus'); el.replaceChildren(); render(el); } }, 'Hapus PIN') : null));
 
   // ---- Suara ----
+  const diagText = () => {
+    const d = audio.diagnose();
+    const st = { running: 'aktif ✅', suspended: 'ditahan browser (ketuk layar / tombol coba) ⚠️', interrupted: 'terhenti oleh sistem ⚠️', closed: 'tertutup', 'belum dibuat': 'belum aktif (ketuk tombol coba)' }[d.state] || d.state;
+    return `🩺 Diagnosa: mesin suara ${st}${d.muted ? ' · DIBISUKAN 🔇' : ''} · efek ${Math.round(d.volSfx * 100)}% · musik ${Math.round(d.volMusic * 100)}%${d.fallback ? ' · mode cadangan' : ''}${d.webAudio ? '' : ' · Web Audio tidak didukung (pakai mode cadangan)'}`;
+  };
+  const diag = h('p', { class: 'subtle', id: 'audio-diag' }, diagText());
   const slider = (label, key, val) => h('label', { class: 'field' }, h('span', `${label}: `, h('b', { id: 'v-' + key }, Math.round(val * 100) + '%')),
     h('input', {
       type: 'range', min: 0, max: 1, step: 0.05, value: val, style: { width: '100%' },
@@ -82,7 +88,7 @@ export async function render(el) {
   const suara = section('🔊 Suara & Permainan',
     slider('Volume musik', 'volMusic', s.volMusic), slider('Volume efek suara', 'volSfx', s.volSfx),
     h('div', { class: 'row' },
-      h('button', { class: 'btn btn-sm', onclick: () => { audio.unlock(); audio.sfx('benar'); } }, '▶ Coba suara benar'),
+      h('button', { class: 'btn btn-sm', onclick: async () => { await audio.test(); diag.textContent = diagText(); } }, '▶ Coba suara benar'),
       h('button', { class: 'btn btn-sm', onclick: () => { audio.unlock(); audio.sfx('salah'); } }, '▶ Coba suara salah'),
       h('button', { class: 'btn btn-sm', onclick: () => { audio.unlock(); audio.toggleMusicPreview(); } }, '▶/⏸ Coba musik')),
     musicName,
@@ -103,7 +109,14 @@ export async function render(el) {
     h('label', { class: 'field' }, h('span', 'Kecepatan suara membaca'),
       h('select', { class: 'input', onchange: e => setSettings({ ttsRate: +e.target.value }) },
         [[0.75, 'Pelan'], [0.9, 'Normal'], [1.05, 'Cepat']].map(([v, l]) => h('option', { value: v, selected: s.ttsRate === v }, l)))),
-    h('p', { class: 'subtle' }, audio.ttsInfo()));
+    h('p', { class: 'subtle' }, audio.ttsInfo()),
+    diag,
+    h('button', {
+      class: 'btn btn-sm', onclick: async () => {
+        await setSettings({ muted: false, volSfx: 0.9, volMusic: 0.35, musicOn: true, tts: true });
+        audio.setMuted(false); await audio.test(); toast('Pengaturan suara dikembalikan ke awal', 'success'); el.replaceChildren(); render(el);
+      }
+    }, '↺ Kembalikan pengaturan suara ke awal'));
 
   // ---- Data ----
   const data = section('💾 Data & Cadangan',

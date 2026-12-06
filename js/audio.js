@@ -4,7 +4,11 @@
 import { getSettings, bus } from './store.js';
 import { idb } from './db.js';
 
-let ctx = null, master, musicBus, sfxBus, noiseBuf = null;
+let ctx = null, master, musicBus, sfxBus, noiseBuf = null, limiterNode = null;
+// Penguat: efek suara & musik dikeraskan lalu dilewatkan limiter (kompresor) agar lantang
+// di speaker tablet/papan interaktif tanpa pecah.
+const SFX_BOOST = 1.9, MUSIC_BOOST = 1.3;
+let fallbackUsed = false;
 let settings = { volMusic: 0.35, volSfx: 0.9, muted: false, musicOn: true, tts: true, ttsRate: 0.9 };
 let duckLevel = 1;
 
@@ -19,15 +23,25 @@ function ensureCtx() {
   if (ctx) return ctx;
   const AC = window.AudioContext || window.webkitAudioContext;
   if (!AC) return null;
-  ctx = new AC();
-  master = ctx.createGain(); master.connect(ctx.destination);
+  try { ctx = new AC({ latencyHint: 'interactive' }); } catch { ctx = new AC(); }
+  const limiter = ctx.createDynamicsCompressor();
+  limiter.threshold.value = -8; limiter.knee.value = 6; limiter.ratio.value = 12;
+  limiter.attack.value = 0.003; limiter.release.value = 0.15;
+  limiter.connect(ctx.destination); limiterNode = limiter;
+  master = ctx.createGain(); master.connect(limiter);
   musicBus = ctx.createGain(); musicBus.connect(master);
   sfxBus = ctx.createGain(); sfxBus.connect(master);
-  noiseBuf = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
-  const d = noiseBuf.getChannelData(0);
-  for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  noiseBuf = makeNoise(ctx);
+  ctx.addEventListener?.('statechange', () => bus.dispatchEvent(new CustomEvent('audio-state', { detail: ctx.state })));
   applyVolumes();
   return ctx;
+}
+
+function makeNoise(c) {
+  const b = c.createBuffer(1, c.sampleRate * 2, c.sampleRate);
+  const d = b.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  return b;
 }
 
 function applyVolumes() {
@@ -35,8 +49,8 @@ function applyVolumes() {
   if (ctx) {
     const t = ctx.currentTime;
     master.gain.setTargetAtTime(settings.muted ? 0 : 1, t, 0.02);
-    musicBus.gain.setTargetAtTime(settings.volMusic * duckLevel, t, 0.08);
-    sfxBus.gain.setTargetAtTime(settings.volSfx, t, 0.02);
+    musicBus.gain.setTargetAtTime(settings.volMusic * duckLevel * MUSIC_BOOST, t, 0.08);
+    sfxBus.gain.setTargetAtTime(settings.volSfx * SFX_BOOST, t, 0.02);
   }
   if (customEl) customEl.volume = Math.max(0, Math.min(1, vm));
 }
@@ -156,22 +170,104 @@ function pickVoice() {
 }
 if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.addEventListener?.('voiceschanged', pickVoice); }
 
+// ---------- cadangan: efek suara dirender ke file WAV & diputar dengan <audio> ----------
+// Dipakai jika Web Audio di perangkat tertahan (mis. WebView lama di papan interaktif).
+const SFX_LEN = { juara: 3.8, benar: 2.4, tada: 1.4, salah: 1.3, bintang: 0.5, pop: 0.3, klik: 0.2, tick: 0.1 };
+const wavCache = {};
+function toWav(buf) {
+  const data = buf.getChannelData(0), n = data.length, out = new DataView(new ArrayBuffer(44 + n * 2));
+  const w = (o, str) => { for (let i = 0; i < str.length; i++) out.setUint8(o + i, str.charCodeAt(i)); };
+  w(0, 'RIFF'); out.setUint32(4, 36 + n * 2, true); w(8, 'WAVE'); w(12, 'fmt '); out.setUint32(16, 16, true);
+  out.setUint16(20, 1, true); out.setUint16(22, 1, true); out.setUint32(24, buf.sampleRate, true);
+  out.setUint32(28, buf.sampleRate * 2, true); out.setUint16(32, 2, true); out.setUint16(34, 16, true);
+  w(36, 'data'); out.setUint32(40, n * 2, true);
+  let peak = 0; for (let i = 0; i < n; i++) peak = Math.max(peak, Math.abs(data[i]));
+  const g = peak > 0 ? Math.min(4, 0.9 / peak) : 1;              // normalisasi ke ±90%
+  for (let i = 0; i < n; i++) out.setInt16(44 + i * 2, Math.max(-1, Math.min(1, data[i] * g)) * 0x7fff, true);
+  return new Blob([out], { type: 'audio/wav' });
+}
+async function renderSfx(name) {
+  if (wavCache[name]) return wavCache[name];
+  const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+  if (!OAC || !SFX[name]) return null;
+  const rate = 44100, off = new OAC(1, Math.ceil(rate * (SFX_LEN[name] || 0.6)), rate);
+  const saved = [ctx, sfxBus, noiseBuf];
+  try {   // jadwalkan suara di konteks offline (sinkron), lalu kembalikan konteks asli
+    ctx = off; sfxBus = off.createGain(); sfxBus.connect(off.destination); noiseBuf = makeNoise(off);
+    SFX[name](0.01);
+  } finally { [ctx, sfxBus, noiseBuf] = saved; }
+  const buf = await off.startRendering();
+  wavCache[name] = URL.createObjectURL(toWav(buf));
+  return wavCache[name];
+}
+function playFallback(name) {
+  if (settings.muted || !settings.volSfx) return;
+  fallbackUsed = true;
+  renderSfx(name).then(url => {
+    if (!url) return;
+    const a = new Audio(url);
+    a.volume = Math.max(0, Math.min(1, settings.volSfx));
+    a.play().catch(() => { });
+  }).catch(() => { });
+}
+
+let unlockedOnce = false;
 export const audio = {
   attachUnlock() {
-    const unlock = () => { this.unlock(); };
-    window.addEventListener('pointerdown', unlock, { capture: true });
-    window.addEventListener('keydown', unlock, { capture: true });
+    // Di layar sentuh, izin suara diberikan saat jari DIANGKAT (pointerup/touchend/click),
+    // bukan saat menyentuh. Semua kejadian dipantau sampai suara benar-benar aktif.
+    const unlock = () => { if (!ctx || ctx.state !== 'running') this.unlock(); };
+    for (const ev of ['pointerdown', 'pointerup', 'touchend', 'mousedown', 'click', 'keydown'])
+      window.addEventListener(ev, unlock, { capture: true, passive: true });
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible' && ctx && ctx.state !== 'running') ctx.resume().catch(() => { });
+    });
+    // iPhone/iPad (Safari 17+): tetap bersuara walau tombol senyap aktif
+    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch { }
   },
   unlock() {
     const c = ensureCtx();
-    if (c && c.state === 'suspended') c.resume();
+    if (!c) return;
+    if (c.state !== 'running') c.resume().catch(() => { });
+    if (!unlockedOnce) {
+      unlockedOnce = true;
+      try { // bunyi hening 1 sampel: cara klasik membuka suara di iOS/WebView lama
+        const b = c.createBuffer(1, 1, c.sampleRate), s0 = c.createBufferSource();
+        s0.buffer = b; s0.connect(c.destination); s0.start(0);
+      } catch { }
+      // siapkan cadangan WAV di latar (tidak butuh izin, tidak bersuara)
+      setTimeout(() => Object.keys(SFX_LEN).forEach(n => renderSfx(n).catch(() => { })), 1500);
+    }
   },
   get ready() { return !!ctx && ctx.state === 'running'; },
 
   sfx(name) {
-    if (!ensureCtx() || !SFX[name]) return;
-    if (ctx.state === 'suspended') ctx.resume();
-    try { SFX[name](ctx.currentTime + 0.02); } catch (e) { console.warn(e); }
+    if (!SFX[name]) return;
+    if (!ensureCtx()) { playFallback(name); return; }
+    if (ctx.state !== 'running') {
+      // Web Audio tertahan: coba aktifkan, dan putar lewat cadangan <audio> agar tetap terdengar
+      ctx.resume().catch(() => { });
+      if (name !== 'tick') playFallback(name);
+      return;
+    }
+    try { SFX[name](ctx.currentTime + 0.02); } catch (e) { console.warn(e); playFallback(name); }
+  },
+
+  /** Ringkasan kondisi suara untuk layar diagnosa. */
+  diagnose() {
+    const st = ctx ? ctx.state : 'belum dibuat';
+    return {
+      state: st, running: st === 'running', muted: !!settings.muted,
+      volSfx: settings.volSfx, volMusic: settings.volMusic, fallback: fallbackUsed,
+      sampleRate: ctx?.sampleRate, webAudio: !!(window.AudioContext || window.webkitAudioContext),
+    };
+  },
+  /** Tes suara: aktifkan & putar bunyi benar. Mengembalikan diagnosa. */
+  async test() {
+    this.unlock();
+    if (ctx && ctx.state !== 'running') { try { await Promise.race([ctx.resume(), new Promise(r => setTimeout(r, 600))]); } catch { } }
+    this.sfx('benar');
+    return this.diagnose();
   },
 
   // Drumroll selama pengacakan berputar
@@ -244,11 +340,12 @@ export const audio = {
   /** Untuk pengujian otomatis: puncak amplitudo keluaran (0..1+) selama `ms`. */
   async _peak(ms = 600) {
     ensureCtx();
-    const an = ctx.createAnalyser(); an.fftSize = 2048; master.connect(an);
+    const an = ctx.createAnalyser(); an.fftSize = 2048; limiterNode.connect(an); // ukur SETELAH limiter = yang keluar ke speaker
     const buf = new Float32Array(an.fftSize); let peak = 0;
     const end = performance.now() + ms;
     while (performance.now() < end) { an.getFloatTimeDomainData(buf); for (const v of buf) peak = Math.max(peak, Math.abs(v)); await new Promise(r => setTimeout(r, 20)); }
-    master.disconnect(an); return peak;
+    limiterNode.disconnect(an); return peak;
   },
+  _wav: name => renderSfx(name),
   _debug() { return { ctx: ctx && ctx.state, seq: !!seqTimer, custom: !!customEl, duck: duckLevel, sfx: Object.keys(SFX) }; },
 };
