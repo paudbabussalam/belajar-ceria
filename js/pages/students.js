@@ -2,6 +2,7 @@
 import { h, toast, modal, confirmDialog, AVATARS, pick, parseCSV, pickFile, readText, shuffle } from '../util.js';
 import { list, save, remove, get } from '../store.js';
 import { classDialog } from './classes.js';
+import { readXlsxRows, xlsxSupported } from '../xlsx.js';
 
 export async function render(el, [classId]) {
   const kelas = await get('classes', classId);
@@ -110,6 +111,27 @@ export function parseNames(text) {
   return out;
 }
 
+/** Baris dari Excel → daftar nama. Mengenali judul kolom "Nama Lengkap" & "Nama Panggilan". */
+export function rowsToNames(rows) {
+  const norm = v => (v || '').toString().trim().toLowerCase().replace(/[*:]/g, '').trim();
+  let hi = -1, iL = -1, iP = -1;
+  for (let r = 0; r < Math.min(rows.length, 30) && hi < 0; r++) {
+    const cells = rows[r].map(norm);
+    const l = cells.findIndex(c => /^nama( lengkap| siswa| murid| anak| peserta didik)?$/.test(c));
+    if (l >= 0) { hi = r; iL = l; iP = cells.findIndex(c => /panggilan/.test(c)); }
+  }
+  if (hi < 0) return parseNames(rows.map(r => r.filter(Boolean).map(c => /[",;]/.test(c) ? `"${c.replace(/"/g, '""')}"` : c).join(',')).join('\n'));
+  const out = [];
+  for (const r of rows.slice(hi + 1)) {
+    const nama = (r[iL] || '').replace(/\s+/g, ' ').trim();
+    if (!nama || /^\d+$/.test(nama)) continue;
+    const pg = iP >= 0 ? (r[iP] || '').trim() : '';
+    out.push({ nama_lengkap: nama, nama_panggilan: pg || nama.split(' ')[0] });
+  }
+  return out;
+}
+const toLines = names => names.map(n => [n.nama_lengkap, n.nama_panggilan].map(v => /[",;]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v).join(', ')).join('\n');
+
 async function importDialog(classId, existing) {
   const ta = h('textarea', { class: 'input', rows: 10, placeholder: 'Satu murid per baris. Contoh:\nAisyah Putri\nBima Saputra, Bima\n3. Citra Lestari' });
   const info = h('p', { class: 'subtle' });
@@ -120,15 +142,34 @@ async function importDialog(classId, existing) {
   };
   ta.addEventListener('input', preview);
   const content = h('div',
-    h('p', { class: 'subtle' }, 'Tempel daftar nama dari Excel, Word, atau WhatsApp. Boleh pakai format "Nama Lengkap, Panggilan". Bisa juga unggah file CSV (di Excel: Simpan Sebagai → CSV).'),
-    ta,
-    h('div', { class: 'row', style: { marginTop: '8px' } },
-      h('button', {
-        class: 'btn btn-sm', type: 'button', onclick: async () => {
-          const f = await pickFile('.csv,.txt,text/csv,text/plain');
-          if (f) { ta.value = await readText(f); preview(); }
-        }
-      }, '📁 Unggah CSV/TXT'), info));
+    h('div', { class: 'card', style: { background: '#F3EEFF', padding: '12px', marginBottom: '10px' } },
+      h('b', '📗 Cara termudah: pakai template Excel'),
+      h('ol', { style: { margin: '6px 0 8px', paddingLeft: '20px' } },
+        h('li', 'Unduh template, isi nama murid (satu baris satu murid).'),
+        h('li', 'Simpan, lalu tekan "Unggah Excel/CSV" dan pilih file tersebut.'),
+        h('li', 'Periksa daftar di bawah, lalu tekan "Tambahkan".')),
+      h('div', { class: 'row' },
+        h('a', { class: 'btn btn-sm', href: 'assets/template-import-murid.xlsx', download: 'Template Import Murid - Ceria Belajar.xlsx', id: 'dl-template' }, '⬇️ Unduh template Excel'),
+        h('button', {
+          class: 'btn btn-sm btn-success', type: 'button', id: 'btn-upload-file', onclick: async () => {
+            const f = await pickFile('.xlsx,.csv,.txt,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,text/csv,text/plain');
+            if (!f) return;
+            const ext = (f.name.split('.').pop() || '').toLowerCase();
+            try {
+              if (ext === 'xls') { toast('File .xls (Excel lama) belum didukung. Buka di Excel → Simpan Sebagai → .xlsx, lalu unggah lagi.', 'error', 6000); return; }
+              if (ext === 'xlsx') {
+                if (!xlsxSupported()) { toast('Browser ini terlalu lama untuk membaca Excel. Simpan sebagai CSV, atau perbarui Chrome.', 'error', 6000); return; }
+                const names = rowsToNames(await readXlsxRows(f));
+                if (!names.length) { toast('Tidak ada nama yang terbaca. Pastikan nama ditulis di kolom "Nama Lengkap".', 'warn', 5000); return; }
+                ta.value = toLines(names);
+              } else ta.value = await readText(f);
+              preview();
+              toast(`File "${f.name}" terbaca. Periksa daftarnya lalu tekan Tambahkan.`, 'success');
+            } catch (e) { console.error(e); toast('File tidak bisa dibaca. Pastikan formatnya .xlsx atau .csv.', 'error', 5000); }
+          }
+        }, '📁 Unggah Excel/CSV'))),
+    h('p', { class: 'subtle', style: { margin: '0 0 6px' } }, 'Atau tempel daftar nama dari Excel, Word, atau WhatsApp. Format: "Nama Lengkap, Panggilan" (panggilan boleh kosong).'),
+    ta, info);
   const ok = await modal('Tambah Banyak Murid', content, [
     { label: 'Batal', value: false },
     {

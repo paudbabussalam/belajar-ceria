@@ -1,6 +1,6 @@
 // Service Worker: membuat aplikasi tetap terbuka & berjalan tanpa internet.
 // Naikkan VERSION setiap kali merilis perubahan agar cache diperbarui.
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.1.0';
 const SHELL_CACHE = 'ceria-shell-' + VERSION;
 const MEDIA_CACHE = 'ceria-media-v1';
 
@@ -11,7 +11,7 @@ const SHELL = [
   'js/pages/classes.js', 'js/pages/dashboard.js', 'js/pages/login.js', 'js/pages/play.js', 'js/pages/questions.js',
   'js/pages/reports.js', 'js/pages/sets.js', 'js/pages/settings.js', 'js/pages/students.js',
   'assets/fonts/ComicRelief-Regular.ttf', 'assets/fonts/ComicRelief-Bold.ttf',
-  'assets/bank-soal-paud.json',
+  'assets/bank-soal-paud.json', 'assets/template-import-murid.xlsx', 'js/xlsx.js',
   'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/icon-maskable-512.png',
 ];
 
