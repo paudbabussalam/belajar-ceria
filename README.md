@@ -155,7 +155,7 @@ Supabase mem-pause proyek gratis yang tidak ada aktivitas database selama 7 hari
 
 Jika proyek terlanjur di-pause: buka dashboard Supabase → pilih proyek → **Resume project**. Data tetap utuh, dan aplikasi tetap bisa dipakai offline selama menunggu.
 
-Opsional: jalankan juga `supabase/migrations/003_hardening.sql` (pengamanan tambahan sesuai saran Security Advisor Supabase).
+Disarankan: jalankan juga `supabase/migrations/003_hardening.sql` setelah `001` dan `002` (pengamanan tambahan sesuai saran Security Advisor Supabase; sudah diterapkan di proyek ceria-belajar).
 
 ## 🔐 Data & Privasi
 
