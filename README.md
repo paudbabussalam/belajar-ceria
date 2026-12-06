@@ -144,6 +144,19 @@ Cukup commit ke `main`. Workflow otomatis memberi versi cache baru, dan pengguna
 4. Setiap guru **Daftar Guru Baru** di proyek baru (akun login tidak ikut pindah), **Masuk**, lalu **Pengaturan → ⬆️ Pulihkan dari cadangan**. Data, gambar, dan suara otomatis diunggah ke proyek baru.
 5. Cek di **Table Editor** proyek baru. Setelah semua guru selesai, proyek lama boleh dihapus.
 
+## 💤 Mencegah Supabase "Tertidur" (paket gratis)
+
+Supabase mem-pause proyek gratis yang tidak ada aktivitas database selama 7 hari. Selama hari sekolah hal ini tidak terjadi (setiap sinkronisasi dihitung aktivitas), tetapi bisa terjadi saat libur panjang. Pencegahannya:
+
+1. Jalankan `supabase/migrations/002_keepalive.sql` di **SQL Editor** (membuat fungsi `ping()` yang hanya mengembalikan jam server).
+2. Workflow `.github/workflows/keepalive.yml` otomatis memanggil `ping()` **setiap 3 hari** memakai Secrets `SUPABASE_URL` & `SUPABASE_KEY`. Cek hasilnya di tab **Actions → Jaga Supabase tetap aktif** (centang hijau = aman). Bisa juga dijalankan manual lewat **Run workflow**.
+3. GitHub mematikan jadwal di repo publik jika 60 hari tanpa aktivitas. Workflow ini menjaga dirinya sendiri dan, bila perlu, membuat catatan kecil di `.github/keepalive.txt`.
+4. Tetap **Unduh cadangan** (Pengaturan) sebelum libur panjang, karena paket gratis tidak punya backup harian.
+
+Jika proyek terlanjur di-pause: buka dashboard Supabase → pilih proyek → **Resume project**. Data tetap utuh, dan aplikasi tetap bisa dipakai offline selama menunggu.
+
+Opsional: jalankan juga `supabase/migrations/003_hardening.sql` (pengamanan tambahan sesuai saran Security Advisor Supabase).
+
 ## 🔐 Data & Privasi
 
 - Setiap guru hanya bisa membaca/mengubah datanya sendiri (Row Level Security di semua tabel).
